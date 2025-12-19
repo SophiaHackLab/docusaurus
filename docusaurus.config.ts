@@ -12,7 +12,7 @@ const isGitHubPages = process.env.BUILD_FOR_GITHUB_PAGES === 'true';
 
 const config: Config = {
   title: 'SophiaHackLab',
-  tagline: 'A collaborative hackerspace for engineers, artists, scientists, and entrepreneurs',
+  tagline: 'Un hackerspace collaboratif pour ingénieurs, artistes, scientifiques et entrepreneurs',
   favicon: 'img/favicon.ico',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
@@ -40,8 +40,8 @@ const config: Config = {
   // useful metadata like html lang. For example, if your site is Chinese, you
   // may want to replace "en" with "zh-Hans".
   i18n: {
-    defaultLocale: 'en',
-    locales: ['en'],
+    defaultLocale: 'fr',
+    locales: ['fr'],
   },
 
   presets: [
@@ -102,7 +102,7 @@ const config: Config = {
           type: 'docSidebar',
           sidebarId: 'tutorialSidebar',
           position: 'left',
-          label: 'Tutorial',
+          label: 'Documentation',
         },
         {to: '/blog', label: 'Blog', position: 'left'},
         {
@@ -116,33 +116,37 @@ const config: Config = {
       style: 'dark',
       links: [
         {
-          title: 'Docs',
+          title: 'Documentation',
           items: [
             {
-              label: 'Tutorial',
+              label: 'Accueil',
               to: '/docs/intro',
             },
           ],
         },
         {
-          title: 'Community',
+          title: 'Communauté',
           items: [
             {
-              label: 'Stack Overflow',
-              href: 'https://stackoverflow.com/questions/tagged/docusaurus',
-            },
-            {
               label: 'Discord',
-              href: 'https://discordapp.com/invite/docusaurus',
+              href: 'https://discord.gg/27GfdV4Jd9',
             },
             {
-              label: 'X',
-              href: 'https://x.com/docusaurus',
+              label: 'Instagram',
+              href: 'https://instagram.com/shl_sophiahacklab',
+            },
+            {
+              label: 'OpenStreetMap',
+              href: 'https://www.openstreetmap.org/node/12045964453',
+            },
+            {
+              label: 'Google Maps',
+              href: 'https://www.google.com/maps/place//data=!4m2!3m1!1s0x12cc2bdc665f9519:0xbec2c67e303a5bbb?sa=X&ved=1t:8290&ictx=111',
             },
           ],
         },
         {
-          title: 'More',
+          title: 'Plus',
           items: [
             {
               label: 'Blog',

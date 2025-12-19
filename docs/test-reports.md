@@ -2,155 +2,164 @@
 sidebar_position: 100
 ---
 
-# Test Reports
+# Rapports de tests
 
-This page provides access to automated test reports for the SophiaHackLab documentation site.
+Cette page fournit un accès aux rapports de tests automatisés pour le site de documentation du SophiaHackLab.
 
-## Overview
+## Vue d'ensemble
 
-We use [Playwright](https://playwright.dev/) for end-to-end testing across multiple browsers (Chromium, Firefox, and WebKit). Tests run automatically on every push to the main branch and for all pull requests.
+Nous utilisons [Playwright](https://playwright.dev/) pour les tests end-to-end sur plusieurs navigateurs (Chromium, Firefox et WebKit). Les tests s'exécutent automatiquement à chaque push sur la branche main et pour toutes les pull requests.
 
-## Latest Test Reports
+## Derniers rapports de tests
 
-### GitHub Actions Artifacts
+### Rapports locaux
 
-The most recent test reports are available as artifacts in GitHub Actions:
+Après l'exécution des tests, deux rapports sont disponibles localement:
 
-1. Visit the [Actions tab](https://github.com/SophiaHackLab/docusaurus/actions)
-2. Click on the latest workflow run
-3. Download artifacts:
-   - **test-results-junit** - JUnit XML format for CI integration
-   - **test-results-html** - Interactive HTML report with screenshots
-   - **test-screenshots** - Screenshots from failed tests (if any)
+- 📊 **`test-results/junit.xml`** - Format JUnit XML pour l'intégration CI
+- 📈 **`test-results/html/index.html`** - Rapport HTML interactif avec captures d'écran et détails complets
 
-### Viewing Reports Locally
+Pour visualiser le rapport HTML, ouvrez le fichier `test-results/html/index.html` dans votre navigateur après avoir exécuté `npm run test:local`.
 
-To generate and view test reports on your local machine:
+### Artéfacts GitHub Actions
+
+Les rapports de tests les plus récents sont disponibles en tant qu'artéfacts dans GitHub Actions:
+
+1. Visitez l'[onglet Actions](https://github.com/SophiaHackLab/docusaurus/actions)
+2. Cliquez sur la dernière exécution du workflow
+3. Téléchargez les artéfacts:
+   - **test-results-junit** - Format JUnit XML pour l'intégration CI
+   - **test-results-html** - Rapport HTML interactif avec captures d'écran
+   - **test-screenshots** - Captures d'écran des tests échoués (le cas échéant)
+
+### Visualiser les rapports localement
+
+Pour générer et visualiser les rapports de tests sur votre machine locale:
 
 ```bash
-# Run full test suite
+# Exécuter la suite de tests complète
 npm run test:local
 
-# View HTML report
+# Visualiser le rapport HTML
 npm run test:report
 ```
 
-## Test Coverage
+## Couverture des tests
 
-Our e2e test suite includes:
+Notre suite de tests e2e inclut:
 
-### Homepage Tests (4 tests × 3 browsers)
-- Page loading and title verification
-- SophiaHackLab branding display
-- Navigation links functionality
-- Tagline display
+### Tests de la page d'accueil (4 tests × 3 navigateurs)
+- Chargement de la page et vérification du titre
+- Affichage de la marque SophiaHackLab
+- Fonctionnalité des liens de navigation
+- Affichage du slogan
 
-### Sidebar Navigation Tests (4 tests × 3 browsers)
-- Sidebar visibility and structure
-- Projects section presence
-- Navigation functionality
-- Nested menu structure
+### Tests de navigation dans la barre latérale (4 tests × 3 navigateurs)
+- Visibilité et structure de la barre latérale
+- Présence de la section projets
+- Fonctionnalité de navigation
+- Structure de menu imbriqué
 
-### Project Pages Tests (18 tests × 3 browsers)
-- All project pages (ROV, Triviak Real, Triviak Mini, Fête de la Science)
-- Page loading and content display
-- CONTRIBUTING and TODO pages
-- Markdown rendering validation
+### Tests des pages de projet (18 tests × 3 navigateurs)
+- Toutes les pages de projet (ROV, Triviak Real, Triviak Mini, Fête de la Science)
+- Chargement et affichage du contenu des pages
+- Pages CONTRIBUTING et TODO
+- Validation du rendu Markdown
 
-**Total:** 69 tests × 3 browsers = 207 test executions per run
+**Total:** 69 tests × 3 navigateurs = 207 exécutions de tests par run
 
-## Test Environments
+## Environnements de test
 
-Tests run in multiple environments:
+Les tests s'exécutent dans plusieurs environnements:
 
-| Environment | Trigger | Reports |
+| Environnement | Déclencheur | Rapports |
 |-------------|---------|---------|
-| **GitHub Actions** | Push to main, Pull requests | GitHub Actions Artifacts |
-| **Local Development** | `npm run test:local` | `test-results/html/index.html` |
-| **CI/CD** | Automated via GitHub Actions | JUnit XML + HTML |
+| **GitHub Actions** | Push sur main, Pull requests | Artéfacts GitHub Actions |
+| **Développement local** | `npm run test:local` | `test-results/html/index.html` |
+| **CI/CD** | Automatisé via GitHub Actions | JUnit XML + HTML |
 
-## Understanding Test Results
+## Comprendre les résultats des tests
 
-### Test Status Indicators
+### Indicateurs d'état des tests
 
-- ✅ **Passed** - Test executed successfully
-- ❌ **Failed** - Test assertion failed
-- ⚠️ **Flaky** - Test passed on retry
-- ⏭️ **Skipped** - Test was skipped
+- ✅ **Réussi** - Test exécuté avec succès
+- ❌ **Échoué** - Assertion du test échouée
+- ⚠️ **Instable** - Test réussi après nouvelle tentative
+- ⏭️ **Ignoré** - Test ignoré
 
-### JUnit XML Format
+### Format JUnit XML
 
-The JUnit XML report (`test-results/junit.xml`) contains:
-- Test suite summary (total, passed, failed, skipped)
-- Individual test results with execution time
-- Error messages and stack traces for failures
-- Compatible with most CI/CD platforms
+Le rapport JUnit XML (`test-results/junit.xml`) contient:
+- Résumé de la suite de tests (total, réussis, échoués, ignorés)
+- Résultats individuels des tests avec temps d'exécution
+- Messages d'erreur et traces de pile pour les échecs
+- Compatible avec la plupart des plateformes CI/CD
 
-### HTML Report
+### Rapport HTML
 
-The HTML report (`test-results/html/index.html`) provides:
-- Interactive test results browser
-- Screenshots of test execution
-- Detailed error messages and stack traces
-- Performance metrics and timing
-- Filterable and searchable results
+Le rapport HTML (`test-results/html/index.html`) fournit:
+- Navigateur de résultats de tests interactif
+- Captures d'écran de l'exécution des tests
+- Messages d'erreur détaillés et traces de pile
+- Métriques de performance et chronométrage
+- Résultats filtrables et consultables
 
-## Continuous Integration
+## Intégration continue
 
-### Automated Testing Workflow
+### Workflow de tests automatisés
 
-Every code change triggers:
+Chaque modification de code déclenche:
 
-1. **Build Verification** - Docusaurus builds successfully
-2. **E2E Testing** - Full test suite across 3 browsers
-3. **Report Generation** - JUnit XML and HTML reports
-4. **Artifact Upload** - Reports saved for 30 days
-5. **Summary Display** - Test results in GitHub Actions UI
+1. **Vérification du build** - Docusaurus se construit avec succès
+2. **Tests E2E** - Suite de tests complète sur 3 navigateurs
+3. **Génération de rapports** - Rapports JUnit XML et HTML
+4. **Upload d'artéfacts** - Rapports sauvegardés pendant 30 jours
+5. **Affichage du résumé** - Résultats des tests dans l'interface GitHub Actions
 
-### Pull Request Checks
+### Vérifications des pull requests
 
-All pull requests must pass:
-- ✅ Build without errors
-- ✅ E2E tests (minimum 95% pass rate)
-- ✅ No broken links
-- ✅ Proper markdown formatting
+Toutes les pull requests doivent passer:
+- ✅ Build sans erreurs
+- ✅ Tests E2E (taux de réussite minimum de 95%)
+- ✅ Pas de liens cassés
+- ✅ Formatage Markdown correct
 
-## Troubleshooting
+## Dépannage
 
-### Test Failures
+### Échecs de tests
 
-If tests fail:
+Si les tests échouent:
 
-1. **Check the HTML report** - Detailed error messages and screenshots
-2. **Run locally** - `npm run test:local` to reproduce
-3. **Review screenshots** - Available in test-results directory
-4. **Check browser compatibility** - Test may fail in specific browser
+1. **Consultez le rapport HTML** - Messages d'erreur détaillés et captures d'écran
+2. **Exécutez localement** - `npm run test:local` pour reproduire
+3. **Examinez les captures d'écran** - Disponibles dans le répertoire test-results
+4. **Vérifiez la compatibilité du navigateur** - Le test peut échouer dans un navigateur spécifique
 
-### Common Issues
+### Problèmes courants
 
-| Issue | Solution |
+| Problème | Solution |
 |-------|----------|
-| Timeout errors | Increase timeout in `playwright.config.ts` |
-| Selector not found | Update page selectors in test files |
-| Server not starting | Check port 3000 is available |
-| Tests flaky | Add explicit waits or retry logic |
+| Erreurs de timeout | Augmenter le timeout dans `playwright.config.ts` |
+| Sélecteur introuvable | Mettre à jour les sélecteurs de page dans les fichiers de test |
+| Serveur ne démarre pas | Vérifier que le port 3000 est disponible |
+| Tests instables | Ajouter des attentes explicites ou une logique de retry |
 
-## Contributing
+## Contribuer
 
-When adding new features, please:
+Lors de l'ajout de nouvelles fonctionnalités, veuillez:
 
-1. Add corresponding e2e tests
-2. Run `npm run test:local` before committing
-3. Ensure all tests pass in pull request checks
-4. Update test documentation if needed
+1. Ajouter les tests e2e correspondants
+2. Exécuter `npm run test:local` avant de committer
+3. S'assurer que tous les tests passent dans les vérifications de pull request
+4. Mettre à jour la documentation des tests si nécessaire
 
-## Resources
+## Ressources
 
-- [Playwright Documentation](https://playwright.dev/)
-- [Writing E2E Tests Guide](https://playwright.dev/docs/writing-tests)
-- [Test Configuration](https://github.com/SophiaHackLab/docusaurus/blob/main/playwright.config.ts)
-- [GitHub Actions Workflows](https://github.com/SophiaHackLab/docusaurus/tree/main/.github/workflows)
+- [Documentation Playwright](https://playwright.dev/)
+- [Guide d'écriture des tests E2E](https://playwright.dev/docs/writing-tests)
+- [Configuration des tests](https://github.com/SophiaHackLab/docusaurus/blob/main/playwright.config.ts)
+- [Workflows GitHub Actions](https://github.com/SophiaHackLab/docusaurus/tree/main/.github/workflows)
 
 ---
 
-**Questions?** Contact the SophiaHackLab team at crew@shl.contact
+**Des questions ?** Contactez l'équipe du SophiaHackLab à crew@shl.contact

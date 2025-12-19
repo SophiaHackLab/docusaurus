@@ -1,42 +1,42 @@
 hackerspace:
   label: Hackerspace
   permalink: /hackerspace
-  description: Articles about hackerspaces and maker culture
+  description: Articles sur les hackerspaces et la culture maker
 
 association:
   label: Association
   permalink: /association
-  description: Community and association news
+  description: Actualités de la communauté et de l'association
 
 don:
   label: Don
   permalink: /don
-  description: Fundraising and donations
+  description: Campagnes de financement et dons
 
 générosité:
   label: Générosité
   permalink: /generosite
-  description: Generosity and community support
+  description: Générosité et soutien communautaire
 
 WeAreOpen:
   label: We Are Open
   permalink: /weareopen
-  description: Open culture and accessibility
+  description: Culture ouverte et accessibilité
 
 innovation:
   label: Innovation
   permalink: /innovation
-  description: Innovation and technology
+  description: Innovation et technologie
 
 catalyseur:
   label: Catalyseur
   permalink: /catalyseur
-  description: Ecosystem catalyst
+  description: Catalyseur d'écosystème
 
 SHL:
   label: SHL
   permalink: /shl
-  description: SophiaHackLab news and updates
+  description: Actualités et mises à jour du SophiaHackLab
 
 SophiaHackLab:
   label: SophiaHackLab
@@ -46,29 +46,29 @@ SophiaHackLab:
 ecosysteme:
   label: Écosystème
   permalink: /ecosysteme
-  description: Tech ecosystem
+  description: Écosystème technologique
 
 SophiaAntipolis:
   label: Sophia Antipolis
   permalink: /sophiaantipolis
-  description: Sophia Antipolis region
+  description: Région de Sophia Antipolis
 
 OpenTalks:
   label: Open Talks
   permalink: /opentalks
-  description: Open Talks events series
+  description: Série d'événements Open Talks
 
 Rust:
   label: Rust
   permalink: /rust
-  description: Rust programming language
+  description: Langage de programmation Rust
 
 événement:
   label: Événement
   permalink: /evenement
-  description: Events and meetups
+  description: Événements et rencontres
 
 programmation:
   label: Programmation
   permalink: /programmation
-  description: Programming and software development
+  description: Programmation et développement logiciel

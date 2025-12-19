@@ -15,9 +15,9 @@ test.describe('Sidebar Navigation', () => {
     // Wait for sidebar to load
     await page.waitForSelector('aside, nav[class*="sidebar"]', { timeout: 5000 });
 
-    // Check for projects in the sidebar
+    // Check for projects in the sidebar (French: "Projets")
     const sidebarContent = page.locator('aside, nav[class*="sidebar"]').first();
-    await expect(sidebarContent).toContainText(/[Pp]rojects/);
+    await expect(sidebarContent).toContainText(/Projets/);
   });
 
   test('should navigate to project pages from sidebar', async ({ page }) => {

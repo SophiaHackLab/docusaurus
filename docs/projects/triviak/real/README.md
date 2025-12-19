@@ -1,25 +1,25 @@
 # Triviak Real
 
-## Table of Contents
+## Sommaire
 
-- [Overview](#overview)
+- [Vue d'ensemble](#vue-densemble)
 - [Description](#description)
-- [Getting Started](#getting-started)
-- [Resources](#resources)
+- [Pour commencer](#pour-commencer)
+- [Ressources](#ressources)
 
-## Overview
+## Vue d'ensemble
 
-This is the Triviak Real project documentation.
+Ceci est la documentation du projet Triviak Real.
 
 ## Description
 
-Add your project description here.
+Ajoutez ici la description de votre projet.
 
-## Getting Started
+## Pour commencer
 
-Instructions for getting started with this project will be added here.
+Les instructions pour démarrer avec ce projet seront ajoutées ici.
 
-## Resources
+## Ressources
 
-- Project repository: [Link to be added]
-- Documentation: [Link to be added]
+- Dépôt du projet: [Lien à ajouter]
+- Documentation: [Lien à ajouter]

@@ -1,0 +1,30 @@
+{
+  "version.label": {
+    "message": "Next",
+    "description": "The label for version current"
+  },
+  "sidebar.tutorialSidebar.category.projects": {
+    "message": "projects",
+    "description": "The label for category 'projects' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Fête de la Science": {
+    "message": "Fête de la Science",
+    "description": "The label for category 'Fête de la Science' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.ROV (Remotely Operated Vehicle)": {
+    "message": "ROV (Remotely Operated Vehicle)",
+    "description": "The label for category 'ROV (Remotely Operated Vehicle)' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.triviak": {
+    "message": "triviak",
+    "description": "The label for category 'triviak' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Triviak Mini": {
+    "message": "Triviak Mini",
+    "description": "The label for category 'Triviak Mini' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Triviak Real": {
+    "message": "Triviak Real",
+    "description": "The label for category 'Triviak Real' in sidebar 'tutorialSidebar'"
+  }
+}

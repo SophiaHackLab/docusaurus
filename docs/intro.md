@@ -2,46 +2,37 @@
 sidebar_position: 1
 ---
 
-# Tutorial Intro
+# Accueil
 
-Let's discover **Docusaurus in less than 5 minutes**.
+Bienvenue sur la documentation du **SophiaHackLab**!
 
-## Getting Started
+## À propos du SophiaHackLab
 
-Get started by **creating a new site**.
+Le SophiaHackLab est un hackerspace collaboratif pour ingénieurs, artistes, scientifiques et entrepreneurs situé à Sophia-Antipolis, France. Notre espace favorise la créativité, l'innovation et le partage de connaissances.
 
-Or **try Docusaurus immediately** with **[docusaurus.new](https://docusaurus.new)**.
+**Site web:** [www.shl.contact](https://www.shl.contact/)
+**Localisation:** Space Antipolis, Bâtiment 9, Sophia-Antipolis
+**Contact:** crew@shl.contact
 
-### What you'll need
+### Nos espaces
 
-- [Node.js](https://nodejs.org/en/download/) version 20.0 or above:
-  - When installing Node.js, you are recommended to check all checkboxes related to dependencies.
+- [💬 Discord](https://discord.gg/27GfdV4Jd9)
+- [📷 Instagram](https://instagram.com/shl_sophiahacklab)
+- [📍 OpenStreetMap](https://www.openstreetmap.org/node/12045964453)
+- [🗺️ Google Maps](https://www.google.com/maps/place//data=!4m2!3m1!1s0x12cc2bdc665f9519:0xbec2c67e303a5bbb?sa=X&ved=1t:8290&ictx=111)
 
-## Generate a new site
+## Explorez nos projets
 
-Generate a new Docusaurus site using the **classic template**.
+Découvrez les projets développés au sein du hackerspace:
 
-The classic template will automatically be added to your project after you run the command:
+- **[ROV](/docs/projects/rov)** - Robot sous-marin téléguidé
+- **[Triviak](/docs/projects/triviak/real)** - Système de quiz interactif
+- **[Fête de la Science](/docs/projects/fete_de_la_science)** - Participation à l'événement annuel de vulgarisation scientifique
 
-```bash
-npm init docusaurus@latest my-website classic
-```
+## Contribuer
 
-You can type this command into Command Prompt, Powershell, Terminal, or any other integrated terminal of your code editor.
+Vous souhaitez contribuer à nos projets ou à cette documentation ? Consultez notre [guide de contribution](/docs/contributing).
 
-The command also installs all necessary dependencies you need to run Docusaurus.
+## Rapports de tests
 
-## Start your site
-
-Run the development server:
-
-```bash
-cd my-website
-npm run start
-```
-
-The `cd` command changes the directory you're working with. In order to work with your newly created Docusaurus site, you'll need to navigate the terminal there.
-
-The `npm run start` command builds your website locally and serves it through a development server, ready for you to view at http://localhost:3000/.
-
-Open `docs/intro.md` (this page) and edit some lines: the site **reloads automatically** and displays your changes.
+Consultez les [rapports de tests](/docs/test-reports) pour suivre la qualité et la stabilité de notre documentation.

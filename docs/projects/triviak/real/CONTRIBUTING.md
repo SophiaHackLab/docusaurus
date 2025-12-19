@@ -1,37 +1,37 @@
-# Contributing to Triviak Real
+# Contribuer au Triviak Real
 
-## Table of Contents
+## Sommaire
 
-- [How to Contribute](#how-to-contribute)
-- [Getting Started](#getting-started)
-- [Code Standards](#code-standards)
-- [Reporting Issues](#reporting-issues)
-- [Questions?](#questions)
+- [Comment contribuer](#comment-contribuer)
+- [Pour commencer](#pour-commencer)
+- [Standards de code](#standards-de-code)
+- [Signaler des problèmes](#signaler-des-problèmes)
+- [Questions ?](#questions-)
 
-## How to Contribute
+## Comment contribuer
 
-We welcome contributions to Triviak Real! Here's how you can help:
+Nous accueillons avec plaisir les contributions au Triviak Real! Voici comment vous pouvez aider:
 
-## Getting Started
+## Pour commencer
 
-1. Fork the repository
-2. Clone your fork locally
-3. Create a new branch for your feature or bugfix
-4. Make your changes
-5. Test your changes
-6. Submit a pull request
+1. Forkez le dépôt
+2. Clonez votre fork localement
+3. Créez une nouvelle branche pour votre fonctionnalité ou correction de bug
+4. Effectuez vos modifications
+5. Testez vos modifications
+6. Soumettez une pull request
 
-## Code Standards
+## Standards de code
 
-- Follow the existing code style
-- Write clear commit messages
-- Add tests for new features
-- Update documentation as needed
+- Suivez le style de code existant
+- Rédigez des messages de commit clairs
+- Ajoutez des tests pour les nouvelles fonctionnalités
+- Mettez à jour la documentation si nécessaire
 
-## Reporting Issues
+## Signaler des problèmes
 
-If you find a bug or have a suggestion, please open an issue on GitHub.
+Si vous trouvez un bug ou avez une suggestion, veuillez ouvrir une issue sur GitHub.
 
-## Questions?
+## Questions ?
 
-Feel free to ask questions in the discussions section or reach out to the maintainers.
+N'hésitez pas à poser vos questions dans la section des discussions ou à contacter les mainteneurs.

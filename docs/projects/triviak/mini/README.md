@@ -1,25 +1,25 @@
 # Triviak Mini
 
-## Table of Contents
+## Sommaire
 
-- [Overview](#overview)
+- [Aperçu](#aperçu)
 - [Description](#description)
-- [Getting Started](#getting-started)
-- [Resources](#resources)
+- [Premiers pas](#premiers-pas)
+- [Ressources](#ressources)
 
-## Overview
+## Aperçu
 
-This is the Triviak Mini project documentation.
+Ceci est la documentation du projet Triviak Mini.
 
 ## Description
 
-Add your project description here.
+Ajoutez votre description du projet ici.
 
-## Getting Started
+## Premiers pas
 
-Instructions for getting started with this project will be added here.
+Les instructions pour démarrer avec ce projet seront ajoutées ici.
 
-## Resources
+## Ressources
 
-- Project repository: [Link to be added]
-- Documentation: [Link to be added]
+- Dépôt du projet: [Lien à ajouter]
+- Documentation: [Lien à ajouter]

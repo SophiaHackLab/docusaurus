@@ -1,280 +1,271 @@
 ---
 sidebar_position: 99
-title: Contributing Guide
-description: Learn how to contribute to the SophiaHackLab documentation
+title: Contribuer
+description: Apprenez à contribuer à la documentation du SophiaHackLab
 ---
 
-# Contributing to SophiaHackLab Documentation
+# Contribuer à la documentation du SophiaHackLab
 
-Welcome to the SophiaHackLab documentation repository! We're excited that you want to contribute. This guide will help you get started.
+Bienvenue dans le dépôt de documentation du SophiaHackLab!
 
-## About SophiaHackLab
+## Sommaire
 
-SophiaHackLab is a collaborative hackerspace for engineers, artists, scientists, entrepreneurs, and other creative people who share a workspace and socialization space in Sophia-Antipolis, France. This documentation site reflects our diverse community and projects.
-
-**Website:** https://www.shl.contact/
-**Location:** Space Antipolis, Building 9, Sophia-Antipolis
-**Contact:** crew@shl.contact
-
-## Table of Contents
-
-- [Getting Started](#getting-started)
-- [Development Workflow](#development-workflow)
-- [How to Contribute](#how-to-contribute)
-- [Adding New Projects](#adding-new-projects)
-- [Documentation Standards](#documentation-standards)
-- [Testing Requirements](#testing-requirements)
-- [Pull Request Process](#pull-request-process)
-- [Code of Conduct](#code-of-conduct)
-- [Getting Help](#getting-help)
+- [Démarrage rapide](#démarrage-rapide)
+- [Configuration de développement](#configuration-de-développement)
+- [Guide de contribution](#guide-de-contribution)
+- [Ajouter de nouveaux projets](#ajouter-de-nouveaux-projets)
+- [Standards de documentation](#standards-de-documentation)
+- [Processus de Pull Request](#processus-de-pull-request)
+- [Code de conduite](#code-de-conduite)
+- [Ressources et aide](#ressources-et-aide)
 
 ---
 
-## Getting Started
+## Démarrage rapide
 
-### Prerequisites
+### Option 1: Contribution depuis le navigateur (recommandé pour les petites modifications)
 
-- **Node.js** 18+ (recommend version 20)
-- **npm** 9+
-- **Git**
-- Basic knowledge of Markdown
+**Pas d'installation requise!** Contribuez directement depuis votre navigateur.
 
-### Initial Setup
+**Éditer une page existante:**
+1. Cliquez sur **"Modifier cette page"** en bas de n'importe quelle page de documentation
+2. Éditez le fichier Markdown dans l'éditeur GitHub
+3. Proposez vos changements via une pull request
 
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/SophiaHackLab/docusaurus.git
-   cd docusaurus
-   ```
+**Ajouter un nouveau fichier:**
+1. Visitez le [dépôt GitHub](https://github.com/SophiaHackLab/docusaurus)
+2. Naviguez vers `docs/` ou un sous-dossier de projet
+3. Cliquez sur **"Add file"** > **"Create new file"**
+4. Rédigez votre contenu et créez une pull request
 
-2. **Install dependencies:**
-   ```bash
-   npm install
-   ```
+### Option 2: Configuration de développement local (pour les modifications complexes)
 
-3. **Start the development server:**
-   ```bash
-   npm start
-   ```
-   The site will open at `http://localhost:3000`
+**Prérequis:**
+- Node.js 18+ (version 20 recommandée)
+- npm 9+
+- Git
+- Connaissance de base de Markdown
 
-4. **Install Playwright browsers:**
-   ```bash
-   npx playwright install --with-deps
-   ```
-   This installs:
-   - Chromium browser
-   - Firefox browser
-   - WebKit browser
-   - System dependencies required for browser automation
-
-5. **Verify everything works:**
-   ```bash
-   npm run test:local
-   ```
-
----
-
-## Development Workflow
-
-### Local Development
-
-Start the development server for live editing:
-
+**Installation rapide:**
 ```bash
+# Cloner et installer
+git clone https://github.com/SophiaHackLab/docusaurus.git
+cd docusaurus
+npm install
+
+# Installer les navigateurs pour les tests
+npx playwright install --with-deps
+
+# Démarrer le développement
 npm start
 ```
 
-Changes to markdown files and code will automatically reload in your browser.
-
-### Building for Production
-
-Test the production build locally:
-
-```bash
-npm run build    # Build the site
-npm run serve    # Serve the production build
-```
-
-### Running Tests
-
-Always run tests before submitting a pull request:
-
-```bash
-# Run full test suite (recommended)
-npm run test:local
-
-# Or run tests individually
-npm run build          # Build site
-npm run serve &        # Serve in background
-npm run test:e2e       # Run e2e tests
-npm run test:report    # View HTML report
-```
-
-**Test Requirements:**
-- All tests must pass (minimum 95% pass rate)
-- Tests run across 3 browsers: Chromium, Firefox, WebKit
-- Test reports are generated automatically
+Le site s'ouvre à `http://localhost:3000` avec rechargement automatique.
 
 ---
 
-## How to Contribute
+## Configuration de développement
 
-### Types of Contributions
+### Workflow de développement
 
-We welcome contributions in many forms:
+**1. Développement local avec rechargement automatique:**
+```bash
+npm start  # Le site s'ouvre à http://localhost:3000
+```
 
-- **Documentation improvements** - Fix typos, clarify instructions, add examples
-- **Project documentation** - Add or update project pages
-- **New features** - Improve the site functionality
-- **Bug fixes** - Fix broken links, formatting issues
-- **Testing** - Add new tests or improve test coverage
-- **Design** - Improve styling and user experience
+**2. Construction et prévisualisation de production:**
+```bash
+npm run build    # Construire le site
+npm run serve    # Servir la construction de production
+```
 
-### Quick Contribution Guide
+**3. Tests (REQUIS avant toute PR):**
+```bash
+npm run test:local   # Suite complète: build + tests sur 3 navigateurs
+npm run test:report  # Voir le rapport HTML des tests
+```
 
-1. **Create a new branch:**
-   ```bash
-   git checkout -b feature/your-feature-name
-   ```
+### Configuration des tests Playwright
 
-2. **Make your changes:**
-   - Edit markdown files in `docs/`
-   - Add images to `static/img/`
-   - Update configuration if needed
+Notre suite de tests s'exécute sur 3 navigateurs (Chromium, Firefox, WebKit) et vérifie 69 scénarios.
 
-3. **Test your changes:**
-   ```bash
-   npm start              # Verify locally
-   npm run test:local     # Run full test suite
-   ```
+**Navigateurs Playwright:**
+```bash
+npx playwright install --with-deps
+```
 
-4. **Commit your changes:**
-   ```bash
-   git add .
-   git commit -m "Description of your changes"
-   ```
+**Exigences de test:**
+- ✅ Taux de réussite minimum: 95% (66/69 tests)
+- ✅ Tests réussis sur les 3 navigateurs
+- ✅ Construction sans erreur
+- ✅ Aucun lien brisé
 
-5. **Push to GitHub:**
-   ```bash
-   git push origin feature/your-feature-name
-   ```
+**Rapports générés:**
+- HTML interactif: `test-results/html/index.html`
+- JUnit XML: `test-results/junit.xml`
+- Captures d'écran des échecs
 
-6. **Create a Pull Request:**
-   - Go to the repository on GitHub
-   - Click "New Pull Request"
-   - Select your branch
-   - Fill in the PR template
-   - Submit for review
+### Commandes courantes
 
-### Contribution Workflow Diagram
+```bash
+# Développement
+npm start              # Serveur de développement
+npm run build          # Construction de production
+npm run serve          # Servir la construction
+
+# Tests
+npm run test:local     # Suite complète (recommandé)
+npm run test:e2e       # Tests e2e uniquement
+npm run test:report    # Ouvrir le rapport HTML
+
+# Maintenance
+npm run clear          # Vider le cache
+npm install            # Mettre à jour les dépendances
+```
+
+---
+
+## Guide de contribution
+
+### Types de contributions acceptées
+
+- 📝 **Documentation** - Corriger, clarifier, ajouter des exemples
+- 🎯 **Projets** - Ajouter ou mettre à jour la documentation de projet
+- ✨ **Fonctionnalités** - Améliorer le site
+- 🐛 **Corrections** - Liens brisés, formatage, fautes de frappe
+- 🧪 **Tests** - Ajouter ou améliorer la couverture de tests
+- 🎨 **Design** - Améliorer le style et l'UX
+
+### Workflow de contribution
 
 ```mermaid
 graph TD
-    A[Start: Fork Repository] --> B[Clone to Local]
-    B --> C[Create Feature Branch]
-    C --> D[Make Changes]
-    D --> E[Test Locally]
-    E --> F{Tests Pass?}
-    F -->|No| D
-    F -->|Yes| G[Commit Changes]
-    G --> H[Push to GitHub]
-    H --> I[Create Pull Request]
-    I --> J[CI Tests Run]
-    J --> K{Tests Pass?}
-    K -->|No| L[Fix Issues]
-    L --> D
-    K -->|Yes| M[Code Review]
-    M --> N{Approved?}
-    N -->|Changes Requested| D
-    N -->|Yes| O[Merge to Main]
-    O --> P[Deploy to GitHub Pages]
-    P --> Q[End: Contribution Complete]
+    A[Cloner le dépôt] --> B[Créer une branche]
+    B --> C[Effectuer des modifications]
+    C --> D[Tester localement]
+    D --> E{Tests OK ?}
+    E -->|Non| C
+    E -->|Oui| F[Commit & Push]
+    F --> G[Créer Pull Request]
+    G --> H[Tests CI]
+    H --> I{CI OK ?}
+    I -->|Non| C
+    I -->|Oui| J[Revue de code]
+    J --> K{Approuvé ?}
+    K -->|Modifications| C
+    K -->|Oui| L[Fusion & Déploiement]
+```
+
+### Étapes de contribution
+
+**1. Créer une branche:**
+```bash
+git checkout -b feature/descriptive-name
+```
+
+**2. Effectuer vos modifications:**
+- Fichiers markdown: `docs/`
+- Images: `static/img/`
+- Configuration: `docusaurus.config.ts`
+
+**3. Tester localement:**
+```bash
+npm start              # Prévisualiser les changements
+npm run test:local     # Exécuter tous les tests
+```
+
+**4. Commit et push:**
+```bash
+git add .
+git commit -m "Description concise des changements"
+git push origin feature/descriptive-name
+```
+
+**5. Créer une Pull Request:**
+- Ouvrir une PR sur GitHub
+- Remplir le modèle de description
+- Attendre la revue de code et l'approbation
+
+### Synchronisation avec main
+
+Avant de créer une PR, synchronisez avec la branche principale:
+```bash
+git checkout main
+git pull origin main
+git checkout your-branch
+git rebase main
 ```
 
 ---
 
-## Adding New Projects
+## Ajouter de nouveaux projets
 
-To add a new project to the documentation:
+### Structure requise
 
-### 1. Create Project Directory
+Chaque projet doit inclure deux fichiers dans `docs/projects/nom-projet/`:
 
-```bash
-mkdir -p docs/projects/your-project-name
-```
-
-### 2. Create Required Files
-
-Each project should have these two files:
-
-**README.md** - Main project documentation:
+**1. README.md** - Documentation principale:
 ```markdown
-# Your Project Name
+# Nom du projet
 
-## Overview
-Brief description of the project.
+## Aperçu
+Description courte du projet.
 
 ## Description
-Detailed information about the project, its goals, and current status.
+Détails, objectifs, état actuel.
 
 ## Technologies
-List of technologies, tools, and frameworks used.
+Outils et frameworks utilisés.
 
-## Team
-Project leads and main contributors.
+## Équipe
+Responsables et contributeurs principaux.
 
-## Getting Involved
-How SHL members can join and contribute.
+## S'impliquer
+Comment rejoindre et contribuer.
 
-## Resources
-- Links to repositories
-- Documentation
-- External resources
+## Ressources
+Liens vers dépôts, docs, ressources externes.
 
 ## Contact
-How to reach the project team.
+Coordonnées de l'équipe.
 ```
 
-**CONTRIBUTING.md** - Project-specific contribution guide:
+**2. CONTRIBUTING.md** - Guide de contribution:
 ```markdown
-# Contributing to Your Project Name
+# Contribuer à [Nom du projet]
 
-## How to Contribute
-Specific instructions for contributing to this project.
+## Configuration
+Instructions d'installation et de configuration.
 
-## Development Setup
-Project-specific setup instructions.
+## Structure
+Organisation des fichiers et répertoires.
 
-## Project Structure
-Overview of project files and directories.
+## Standards
+Conventions de code et pratiques.
 
-## Coding Standards
-Project-specific standards and conventions.
-
-## Testing
-How to test this project.
+## Tests
+Procédures de test spécifiques.
 ```
 
+### Étapes de création
 
-### 3. Verify in Sidebar
-
-The sidebar automatically generates from the filesystem. Start the dev server to verify your project appears:
-
+**1. Créer le répertoire:**
 ```bash
-npm start
+mkdir -p docs/projects/nom-projet
 ```
 
-Navigate to your project page and verify all files are accessible.
+**2. Créer les fichiers requis** (README.md et CONTRIBUTING.md)
 
-### 4. Add Tests
+**3. Vérifier l'affichage:**
+```bash
+npm start  # Vérifier que le projet apparaît dans la barre latérale
+```
 
-Add tests for your new project in `tests/projects.spec.ts`:
-
+**4. Ajouter des tests dans `tests/projects.spec.ts`:**
 ```typescript
-test('should load Your Project page', async ({ page }) => {
-  await page.goto('/docs/projects/your-project-name');
-  await expect(page).toHaveTitle(/Your Project Name/);
+test('should load Nom Project page', async ({ page }) => {
+  await page.goto('/docs/projects/nom-projet');
+  await expect(page).toHaveTitle(/Nom Project/);
   const mainContent = page.locator('article, main').first();
   await expect(mainContent).toBeVisible();
 });
@@ -282,161 +273,53 @@ test('should load Your Project page', async ({ page }) => {
 
 ---
 
-## Documentation Standards
+## Standards de documentation
 
-### Markdown Guidelines
+### Conventions Markdown
 
-- Use **clear, concise language**
-- Use **headings** to organize content (H1 for title, H2 for sections, H3 for subsections)
-- Use **code blocks** with language syntax highlighting
-- Use **lists** for steps and bullet points
-- Use **links** for references (relative for internal, absolute for external)
-- Use **images** sparingly, store in `static/img/`
+**Structure:**
+- Langage clair et concis
+- Titres hiérarchiques: H1 (titre), H2 (sections), H3 (sous-sections)
+- Listes pour les étapes et points
+- Images dans `static/img/` (utilisez avec parcimonie)
 
-### File Naming
+**Code:**
+```bash
+# Toujours spécifier le langage pour la coloration syntaxique
+npm install
 
-- Use **lowercase** with **hyphens** for directory names: `your-project-name`
-- Use **UPPERCASE** for standard files: `README.md`, `CONTRIBUTING.md`
-- Use **descriptive names** for other markdown files: `installation-guide.md`
+# Ajouter des commentaires pour le code complexe
+npm start  # Démarre le serveur de développement
+```
+
+**Liens:**
+- Internes: chemins relatifs `[Projet](../projects/rov/README.md)`
+- Externes: URLs absolues `[Docusaurus](https://docusaurus.io/)`
+
+### Nomenclature
+
+- **Répertoires:** minuscules-avec-tirets (`nom-projet`)
+- **Fichiers standards:** MAJUSCULES (`README.md`, `CONTRIBUTING.md`)
+- **Autres fichiers:** minuscules-descriptifs (`guide-installation.md`)
 
 ### Frontmatter
 
-Add frontmatter to control page metadata and sidebar ordering:
-
+Configurez les métadonnées de page:
 ```markdown
 ---
 sidebar_position: 1
-title: Custom Page Title
-description: Page description for SEO
+title: Titre personnalisé
+description: Description SEO
 ---
-
-# Page Content
-```
-
-### Code Examples
-
-Always include:
-- **Language identifier** for syntax highlighting
-- **Comments** for complex code
-- **Complete examples** that can be copy-pasted
-
-Example:
-```bash
-# Install dependencies
-npm install
-
-# Start development server
-npm start
-```
-
-### Links
-
-- **Internal links:** Use relative paths
-  ```markdown
-  [README](./README.md)
-  [Project](../projects/rov/README.md)
-  ```
-
-- **External links:** Use absolute URLs
-  ```markdown
-  [Docusaurus](https://docusaurus.io/)
-  [SHL Website](https://www.shl.contact/)
-  ```
-
----
-
-## Testing Requirements
-
-### Playwright Configuration
-
-Our testing setup uses Playwright with the following configuration:
-
-**Browsers Tested:**
-- Chromium (Desktop Chrome)
-- Firefox (Desktop Firefox)
-- WebKit (Desktop Safari)
-
-**Configuration Details** (`playwright.config.ts`):
-- **Test Directory:** `./tests`
-- **Base URL:** `http://localhost:3000`
-- **Parallel Execution:** Tests run in parallel (except on CI)
-- **Retries:** 2 retries on CI, 0 locally
-- **Screenshots:** Captured on test failure
-- **Trace:** Collected on first retry
-- **Reporters:**
-  - HTML report: `test-results/html/index.html`
-  - JUnit XML: `test-results/junit.xml`
-  - List (console output)
-
-**Web Server:**
-- Automatically starts dev server before tests
-- Runs on port 3000
-- 120 second timeout for server startup
-- Reuses existing server in development
-
-**Installing Browsers:**
-If you haven't already, install Playwright browsers:
-```bash
-npx playwright install --with-deps
-```
-
-### Before Submitting a PR
-
-You MUST run the full test suite and ensure tests pass:
-
-```bash
-npm run test:local
-```
-
-This will:
-1. Build the production site
-2. Serve it locally
-3. Run 69 tests across 3 browsers
-4. Generate test reports
-
-### Expected Results
-
-- **Minimum pass rate:** 95% (66/69 tests)
-- **All browsers:** Tests should pass on Chromium, Firefox, and WebKit
-- **No build errors:** Build should complete without errors
-- **No broken links:** All internal links should work
-
-### Test Reports
-
-After running tests, view the HTML report:
-
-```bash
-npm run test:report
-```
-
-This opens an interactive report showing:
-- Test results per browser
-- Screenshots of failures
-- Detailed error messages
-
-### Adding New Tests
-
-If you add new pages or features, add corresponding tests in `tests/`:
-
-```typescript
-import { test, expect } from '@playwright/test';
-
-test.describe('Your Feature', () => {
-  test('should work as expected', async ({ page }) => {
-    await page.goto('/your-page');
-    await expect(page).toHaveTitle(/Expected Title/);
-    // Add more assertions
-  });
-});
 ```
 
 ---
 
-## Pull Request Process
+## Processus de Pull Request
 
-### Before Creating a PR
+### Avant de créer une PR
 
-1. **Sync with main branch:**
+1. **Synchronisez avec la branche main:**
    ```bash
    git checkout main
    git pull origin main
@@ -444,236 +327,178 @@ test.describe('Your Feature', () => {
    git rebase main
    ```
 
-2. **Run tests locally:**
+2. **Exécutez les tests localement:**
    ```bash
    npm run test:local
    ```
 
-3. **Review your changes:**
+3. **Révisez vos modifications:**
    ```bash
    git diff main
    ```
 
-### Creating a Pull Request
+### Créer une Pull Request
 
-1. **Push your branch:**
+1. **Poussez votre branche:**
    ```bash
    git push origin your-branch
    ```
 
-2. **Open PR on GitHub:**
-   - Click "New Pull Request"
-   - Select `main` as base branch
-   - Select your branch as compare branch
+2. **Ouvrez une PR sur GitHub:**
+   - Cliquez sur "New Pull Request"
+   - Sélectionnez `main` comme branche de base
+   - Sélectionnez votre branche comme branche de comparaison
 
-3. **Fill in PR template:**
-   - **Title:** Clear, descriptive summary
-   - **Description:** What changes you made and why
-   - **Testing:** Confirm you ran tests locally
-   - **Screenshots:** Add if you changed UI/styling
+3. **Remplissez le modèle de PR:**
+   - **Titre:** Résumé clair et descriptif
+   - **Description:** Quelles modifications vous avez effectuées et pourquoi
+   - **Tests:** Confirmez que vous avez exécuté les tests localement
+   - **Captures d'écran:** Ajoutez si vous avez modifié l'UI/le style
 
-4. **Submit for review**
+4. **Soumettez pour révision**
 
-### PR Requirements
+### Exigences de PR
 
-Your PR must:
-- ✅ Pass all automated tests (GitHub Actions)
-- ✅ Have a clear description
-- ✅ Reference related issues (if any)
-- ✅ Follow documentation standards
-- ✅ Not introduce broken links
-- ✅ Build successfully
+Votre PR doit:
+- ✅ Réussir tous les tests automatisés (GitHub Actions)
+- ✅ Avoir une description claire
+- ✅ Référencer les issues liées (le cas échéant)
+- ✅ Suivre les standards de documentation
+- ✅ Ne pas introduire de liens brisés
+- ✅ Se construire avec succès
 
-### Review Process
+### Processus de révision
 
-1. **Automated checks** run via GitHub Actions:
-   - Build verification
-   - E2E tests (69 tests × 3 browsers)
-   - Test report generation
+1. **Vérifications automatisées** exécutées via GitHub Actions:
+   - Vérification de la construction
+   - Tests E2E (69 tests × 3 navigateurs)
+   - Génération de rapport de test
 
-2. **Manual review** by maintainers:
-   - Code quality
-   - Documentation clarity
-   - Consistency with project standards
+2. **Révision manuelle** par les mainteneurs:
+   - Qualité du code
+   - Clarté de la documentation
+   - Cohérence avec les standards du projet
 
-3. **Feedback incorporation:**
-   - Address review comments
-   - Push updates to your branch
-   - Request re-review
+3. **Incorporation des retours:**
+   - Répondez aux commentaires de révision
+   - Poussez les mises à jour vers votre branche
+   - Demandez une nouvelle révision
 
-4. **Merge:**
-   - Once approved, your PR will be merged
-   - Site will automatically deploy to GitHub Pages
+4. **Fusion:**
+   - Une fois approuvé, votre PR sera fusionnée
+   - Le site sera automatiquement déployé sur GitHub Pages
 
 ---
 
-## Code of Conduct
+## Code de conduite
 
-### Our Values
+### Nos valeurs
 
-As a collaborative hackerspace, SophiaHackLab values:
+En tant que hackerspace collaboratif, SophiaHackLab valorise:
 
-- **Inclusivity** - Welcome people from all backgrounds
-- **Respect** - Treat everyone with kindness and consideration
-- **Collaboration** - Work together, share knowledge
-- **Creativity** - Encourage experimentation and innovation
-- **Openness** - Share ideas and resources freely
+- **Inclusivité** - Accueillir les personnes de tous horizons
+- **Respect** - Traiter tout le monde avec gentillesse et considération
+- **Collaboration** - Travailler ensemble, partager les connaissances
+- **Créativité** - Encourager l'expérimentation et l'innovation
+- **Ouverture** - Partager les idées et les ressources librement
 
-### Expected Behavior
+### Comportement attendu
 
-- Be respectful and considerate in all interactions
-- Provide constructive feedback
-- Help others learn and grow
-- Credit others for their contributions
-- Welcome newcomers and help them get started
+- Soyez respectueux et attentionné dans toutes les interactions
+- Fournissez des retours constructifs
+- Aidez les autres à apprendre et à grandir
+- Créditez les autres pour leurs contributions
+- Accueillez les nouveaux venus et aidez-les à démarrer
 
-### Unacceptable Behavior
+### Comportement inacceptable
 
-- Harassment or discrimination of any kind
-- Disrespectful or inflammatory comments
-- Personal attacks or trolling
-- Publishing others' private information
-- Other conduct inappropriate for a professional setting
+- Harcèlement ou discrimination de toute nature
+- Commentaires irrespectueux ou inflammatoires
+- Attaques personnelles ou trolling
+- Publication d'informations privées d'autrui
+- Autre conduite inappropriée pour un cadre professionnel
 
-### Reporting Issues
+### Signalement de problèmes
 
-If you experience or witness unacceptable behavior:
+Si vous vivez ou êtes témoin d'un comportement inacceptable:
 - Contact: crew@shl.contact
-- Maintainers will review and take appropriate action
-- All reports will be handled confidentially
+- Les mainteneurs examineront et prendront les mesures appropriées
+- Tous les signalements seront traités de manière confidentielle
 
 ---
 
-## Getting Help
+## Ressources et aide
 
-### Documentation Resources
+### Documentation du projet
 
-- **[README.md](https://github.com/SophiaHackLab/docusaurus/blob/main/README.md)** - Main project documentation
-- **[DEPLOYMENT.md](https://github.com/SophiaHackLab/docusaurus/blob/main/DEPLOYMENT.md)** - Deployment instructions
-- **[PROJECT_SUMMARY.md](https://github.com/SophiaHackLab/docusaurus/blob/main/PROJECT_SUMMARY.md)** - Complete project overview
+- [README.md](https://github.com/SophiaHackLab/docusaurus/blob/main/README.md) - Vue d'ensemble
+- [DEPLOYMENT.md](https://github.com/SophiaHackLab/docusaurus/blob/main/DEPLOYMENT.md) - Déploiement
+- [PROJECT_SUMMARY.md](https://github.com/SophiaHackLab/docusaurus/blob/main/PROJECT_SUMMARY.md) - Résumé complet
 
-### External Resources
+### Documentation externe
 
-- **[Docusaurus Documentation](https://docusaurus.io/docs)** - Official Docusaurus docs
-- **[Playwright Documentation](https://playwright.dev/)** - Testing framework docs
-- **[GitHub Actions Documentation](https://docs.github.com/en/actions)** - CI/CD docs
-- **[Markdown Guide](https://www.markdownguide.org/)** - Markdown syntax reference
+- [Docusaurus](https://docusaurus.io/docs) - Framework de documentation
+- [Playwright](https://playwright.dev/) - Tests E2E
+- [GitHub Actions](https://docs.github.com/en/actions) - CI/CD
+- [Markdown Guide](https://www.markdownguide.org/) - Syntaxe Markdown
 
-### Getting Support
+### Support
 
-**For Documentation Questions:**
-- Open an issue on GitHub
-- Ask in SHL Slack/Discord
-- Email: crew@shl.contact
+**Questions sur la documentation:**
+- Issues GitHub
+- Canaux communautaires SHL
+- crew@shl.contact
 
-**For Technical Issues:**
-- Check existing GitHub issues
-- Review troubleshooting in [DEPLOYMENT.md](https://github.com/SophiaHackLab/docusaurus/blob/main/DEPLOYMENT.md)
-- Check Docusaurus documentation
-- Ask maintainers for help
+**Problèmes techniques:**
+- Issues GitHub existantes
+- [DEPLOYMENT.md](https://github.com/SophiaHackLab/docusaurus/blob/main/DEPLOYMENT.md)
+- Documentation Docusaurus
 
-**For SophiaHackLab Questions:**
-- Visit: https://www.shl.contact/
-- Email: crew@shl.contact
-- Visit us: Space Antipolis, Building 9, Sophia-Antipolis
+**À propos du SophiaHackLab:**
+- **Web:** https://www.shl.contact/
+- **Email:** crew@shl.contact
+- **Visite:** Space Antipolis, Bâtiment 9, Sophia-Antipolis
 
----
-
-## Project Structure Reference
+### Structure du projet
 
 ```
 docusaurus/
-├── .github/workflows/       # GitHub Actions CI/CD
-│   ├── deploy.yml          # Automated deployment
-│   └── test.yml            # E2E testing
-├── docs/                   # Documentation markdown files
-│   ├── intro.md            # Introduction page
-│   ├── test-reports.md     # Test reports documentation
-│   └── projects/           # Project documentation
-│       ├── fete_de_la_science/
-│       ├── rov/
-│       └── triviak/
-│           ├── mini/
-│           └── real/
-├── blog/                   # Blog posts (optional)
-├── src/                    # React components
-│   ├── components/         # Custom React components
-│   ├── css/               # Global styles
-│   └── pages/             # Custom pages
-├── static/                 # Static assets
-│   ├── img/               # Images
-│   └── test-reports/      # Test reports (GitHub Pages)
-├── tests/                  # Playwright e2e tests
-│   ├── homepage.spec.ts
-│   ├── sidebar.spec.ts
-│   └── projects.spec.ts
-├── scripts/                # Utility scripts
-│   ├── test-local.sh      # Local testing script
-│   └── copy-test-reports.sh
-├── docusaurus.config.ts    # Docusaurus configuration
-├── playwright.config.ts    # Playwright configuration
-├── sidebars.ts            # Sidebar configuration
-└── package.json           # Dependencies and scripts
+├── .github/workflows/      # CI/CD GitHub Actions
+├── docs/                   # Fichiers Markdown
+│   ├── intro.md
+│   └── projects/           # Documentation des projets
+├── src/                    # Composants React & pages
+├── static/                 # Ressources statiques (images)
+├── tests/                  # Tests E2E Playwright
+├── docusaurus.config.ts    # Configuration principale
+├── playwright.config.ts    # Configuration des tests
+└── package.json           # Dépendances et scripts
 ```
 
----
+### Référence rapide
 
-## Quick Reference
-
-### Common Commands
-
+**Commandes npm:**
 ```bash
-# Development
-npm start              # Start dev server
-npm run build          # Build for production
-npm run serve          # Serve production build
-
-# Testing
-npm run test:e2e       # Run e2e tests
-npm run test:local     # Full test suite
-npm run test:report    # View test report
-
-# Maintenance
-npm run clear          # Clear Docusaurus cache
-npm install            # Install/update dependencies
+npm start          # Dev server
+npm run build      # Production build
+npm run serve      # Serve build
+npm run test:local # Tests complets
+npm run test:report # Rapport HTML
+npm run clear      # Vider cache
 ```
 
-### Useful Git Commands
-
+**Commandes Git:**
 ```bash
-# Branch management
-git checkout main           # Switch to main
-git pull origin main        # Update main branch
-git checkout -b feature/x   # Create new branch
-git branch -d feature/x     # Delete branch
-
-# Making changes
-git status                  # Check status
-git add .                   # Stage all changes
-git commit -m "message"     # Commit changes
-git push origin branch      # Push to GitHub
-
-# Syncing
-git fetch origin           # Fetch updates
-git rebase main            # Rebase on main
-git pull --rebase          # Pull with rebase
+git checkout -b feature/nom    # Créer branche
+git add . && git commit -m ""  # Commit
+git push origin feature/nom    # Push
+git checkout main && git pull  # Sync main
+git rebase main                # Rebase sur main
 ```
 
 ---
 
-## Questions?
+**Merci de contribuer au SophiaHackLab!** 🚀
 
-If you have any questions about contributing:
-
-1. Check the documentation resources above
-2. Search existing GitHub issues
-3. Ask in SHL community channels
-4. Email crew@shl.contact
-
-**Thank you for contributing to SophiaHackLab!** 🚀
-
----
-
-**Website:** https://www.shl.contact/
-**Repository:** https://github.com/SophiaHackLab/docusaurus
-**Live Site:** https://sophiahacklab.github.io/docusaurus/
+**Liens utiles:**
+[Site web](https://www.shl.contact/) | [Dépôt GitHub](https://github.com/SophiaHackLab/docusaurus) | [Site de documentation](https://sophiahacklab.github.io/docusaurus/)

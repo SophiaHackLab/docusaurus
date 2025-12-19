@@ -41,18 +41,16 @@ test.describe('Project Pages', () => {
   }
 
   test('should render markdown content correctly', async ({ page }) => {
-    await page.goto('/docs/projects/rov');
+    await page.goto('/docs/projects/rov/README');
 
-    // Check for markdown elements
-    const article = page.locator('article, main').first();
+    // Check that the page loaded and has content
+    await expect(page.locator('h1').first()).toBeVisible();
 
-    // Should have headings
-    const headings = article.locator('h1, h2, h3');
-    await expect(await headings.count()).toBeGreaterThan(0);
-
-    // Should have paragraphs
-    const paragraphs = article.locator('p');
-    await expect(await paragraphs.count()).toBeGreaterThan(0);
+    // Check for markdown content (should have some text)
+    const mainContent = page.locator('article, main').first();
+    await expect(mainContent).toBeVisible();
+    const textContent = await mainContent.textContent();
+    expect(textContent?.length).toBeGreaterThan(100);
   });
 
   test('should have CONTRIBUTING page for each project', async ({ page }) => {
@@ -65,7 +63,7 @@ test.describe('Project Pages', () => {
 
     for (const path of contributingPages) {
       await page.goto(path);
-      await expect(page.locator('h1')).toContainText(/Contributing/i);
+      await expect(page.locator('h1')).toContainText(/Contribuer/i);
     }
   });
 

@@ -1,56 +1,56 @@
 # Fête de la Science - TODO
 
-## Table of Contents
+## Sommaire
 
-- [Pre-Event Planning](#pre-event-planning)
-  - [High Priority](#high-priority)
-  - [Medium Priority](#medium-priority)
-  - [Low Priority](#low-priority)
-- [During Event](#during-event)
-- [Post-Event](#post-event)
-- [Completed Tasks](#completed-tasks)
+- [Planification pré-événement](#planification-pré-événement)
+  - [Priorité élevée](#priorité-élevée)
+  - [Priorité moyenne](#priorité-moyenne)
+  - [Priorité basse](#priorité-basse)
+- [Pendant l'événement](#pendant-lévénement)
+- [Après l'événement](#après-lévénement)
+- [Tâches terminées](#tâches-terminées)
 - [Notes](#notes)
 
-## Pre-Event Planning
+## Planification pré-événement
 
-### High Priority
-- [ ] Define theme and focus areas
-- [ ] Recruit workshop leaders and presenters
-- [ ] Reserve space and confirm logistics
-- [ ] Create promotional materials
+### Priorité élevée
+- [ ] Définir le thème et les domaines d'intérêt
+- [ ] Recruter des animateurs d'ateliers et des présentateurs
+- [ ] Réserver l'espace et confirmer la logistique
+- [ ] Créer du matériel promotionnel
 
-### Medium Priority
-- [ ] Develop workshop plans and materials
-- [ ] Coordinate with other participants
-- [ ] Prepare demonstrations and exhibits
-- [ ] Organize volunteer schedule
+### Priorité moyenne
+- [ ] Élaborer les plans d'ateliers et le matériel
+- [ ] Coordonner avec les autres participants
+- [ ] Préparer les démonstrations et les expositions
+- [ ] Organiser le planning des bénévoles
 
-### Low Priority
-- [ ] Create documentation and photos of preparations
-- [ ] Design signage and visual materials
-- [ ] Plan social media coverage
+### Priorité basse
+- [ ] Créer de la documentation et des photos des préparatifs
+- [ ] Concevoir la signalétique et les supports visuels
+- [ ] Planifier la couverture sur les réseaux sociaux
 
-## During Event
+## Pendant l'événement
 
-- [ ] Set up exhibits and workshops
-- [ ] Welcome visitors and provide information
-- [ ] Run workshops and demonstrations
-- [ ] Document the event (photos, videos)
-- [ ] Gather feedback from participants
+- [ ] Installer les expositions et les ateliers
+- [ ] Accueillir les visiteurs et fournir des informations
+- [ ] Animer les ateliers et les démonstrations
+- [ ] Documenter l'événement (photos, vidéos)
+- [ ] Recueillir les retours des participants
 
-## Post-Event
+## Après l'événement
 
-- [ ] Clean up and return materials
-- [ ] Compile event report and statistics
-- [ ] Share photos and documentation
-- [ ] Thank volunteers and participants
-- [ ] Debrief and identify improvements for next year
+- [ ] Nettoyer et retourner le matériel
+- [ ] Compiler le rapport d'événement et les statistiques
+- [ ] Partager les photos et la documentation
+- [ ] Remercier les bénévoles et les participants
+- [ ] Faire un débriefing et identifier les améliorations pour l'année prochaine
 
-## Completed Tasks
+## Tâches terminées
 
-- [x] Created project directory structure
-- [x] Added initial documentation files
+- [x] Créé la structure de répertoire du projet
+- [x] Ajouté les fichiers de documentation initiaux
 
 ## Notes
 
-The Fête de la Science is a wonderful opportunity to share SHL's collaborative spirit and showcase the innovative work of our community of engineers, artists, scientists, and entrepreneurs.
+La Fête de la Science est une merveilleuse opportunité de partager l'esprit collaboratif de SHL et de mettre en valeur le travail innovant de notre communauté d'ingénieurs, d'artistes, de scientifiques et d'entrepreneurs.

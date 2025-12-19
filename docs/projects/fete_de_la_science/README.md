@@ -1,29 +1,29 @@
 # Fête de la Science
 
-## Table of Contents
+## Sommaire
 
-- [Overview](#overview)
+- [Vue d'ensemble](#vue-densemble)
 - [Description](#description)
-- [Objectives](#objectives)
-- [Resources](#resources)
+- [Objectifs](#objectifs)
+- [Ressources](#ressources)
 
-## Overview
+## Vue d'ensemble
 
-SophiaHackLab's participation in the Fête de la Science - an annual science festival celebrating scientific discovery and innovation.
+Participation du SophiaHackLab à la Fête de la Science - un festival scientifique annuel célébrant la découverte et l'innovation scientifiques.
 
 ## Description
 
-This project documents SHL's activities, workshops, and demonstrations for the Fête de la Science, showcasing the intersection of technology, art, and science in our collaborative hackerspace.
+Ce projet documente les activités, ateliers et démonstrations de SHL pour la Fête de la Science, mettant en valeur l'intersection de la technologie, de l'art et de la science dans notre hackerspace collaboratif.
 
-## Objectives
+## Objectifs
 
-- Share our passion for science and technology with the public
-- Demonstrate hands-on projects created by our community
-- Inspire the next generation of engineers, artists, and scientists
-- Showcase the collaborative spirit of our hackerspace
+- Partager notre passion pour la science et la technologie avec le grand public
+- Démontrer des projets pratiques créés par notre communauté
+- Inspirer la prochaine génération d'ingénieurs, d'artistes et de scientifiques
+- Mettre en valeur l'esprit collaboratif de notre hackerspace
 
-## Resources
+## Ressources
 
-- Project repository: [Link to be added]
-- Event details: [Link to be added]
+- Dépôt du projet: [Lien à ajouter]
+- Détails de l'événement: [Lien à ajouter]
 - SophiaHackLab: https://www.shl.contact/

@@ -21,7 +21,7 @@ function HomepageHeader() {
           <Link
             className={clsx('button', styles.heroButton)}
             to="/docs/intro">
-            Explore Our Space
+            Explorez notre espace
           </Link>
         </div>
       </div>
@@ -34,7 +34,7 @@ export default function Home(): ReactNode {
   return (
     <Layout
       title={`${siteConfig.title}`}
-      description="A collaborative hackerspace for engineers, artists, scientists, and entrepreneurs">
+      description="Un hackerspace collaboratif pour ingénieurs, artistes, scientifiques et entrepreneurs">
       <HomepageHeader />
       <main>
         <HomepageFeatures />

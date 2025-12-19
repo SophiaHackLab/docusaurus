@@ -1,48 +1,48 @@
-# Contributing to Fête de la Science
+# Contribuer à la Fête de la Science
 
-## Table of Contents
+## Sommaire
 
-- [How to Contribute](#how-to-contribute)
-- [Ways to Contribute](#ways-to-contribute)
-- [Getting Started](#getting-started)
-- [Community Guidelines](#community-guidelines)
-- [Questions?](#questions)
+- [Comment contribuer](#comment-contribuer)
+- [Façons de contribuer](#façons-de-contribuer)
+- [Pour commencer](#pour-commencer)
+- [Lignes directrices de la communauté](#lignes-directrices-de-la-communauté)
+- [Des questions ?](#des-questions-)
 
-## How to Contribute
+## Comment contribuer
 
-We welcome all SophiaHackLab members and community supporters to contribute to our Fête de la Science activities!
+Nous invitons tous les membres du SophiaHackLab et les soutiens de la communauté à contribuer à nos activités de la Fête de la Science!
 
-## Ways to Contribute
+## Façons de contribuer
 
-1. **Propose a workshop or demonstration**
-   - Share your project with the public
-   - Lead a hands-on activity
-   - Give a presentation or demo
+1. **Proposer un atelier ou une démonstration**
+   - Partagez votre projet avec le public
+   - Animez une activité pratique
+   - Donnez une présentation ou une démonstration
 
-2. **Help with organization**
-   - Event planning and coordination
-   - Communication and outreach
-   - Setup and logistics
+2. **Aider à l'organisation**
+   - Planification et coordination de l'événement
+   - Communication et sensibilisation
+   - Installation et logistique
 
-3. **Create educational materials**
+3. **Créer du matériel pédagogique**
    - Documentation
-   - Visual aids and presentations
-   - Interactive exhibits
+   - Supports visuels et présentations
+   - Expositions interactives
 
-## Getting Started
+## Pour commencer
 
-1. Join the discussion on our Discord server
-2. Contact crew@shl.contact for coordination
-3. Check our planning documents and sign up for tasks
-4. Collaborate with other members on shared activities
+1. Rejoignez la discussion sur notre serveur Discord
+2. Contactez crew@shl.contact pour la coordination
+3. Consultez nos documents de planification et inscrivez-vous aux tâches
+4. Collaborez avec d'autres membres sur des activités partagées
 
-## Community Guidelines
+## Lignes directrices de la communauté
 
-- Embrace diversity of backgrounds and perspectives
-- Focus on accessible, engaging presentations
-- Collaborate and support fellow members
-- Share knowledge generously
+- Valorisez la diversité des origines et des perspectives
+- Privilégiez des présentations accessibles et engageantes
+- Collaborez et soutenez les autres membres
+- Partagez les connaissances généreusement
 
-## Questions?
+## Des questions ?
 
-Reach out on Discord or email crew@shl.contact
+Contactez-nous sur Discord ou par email à crew@shl.contact

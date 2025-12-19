@@ -11,33 +11,33 @@ type FeatureItem = {
 
 const FeatureList: FeatureItem[] = [
   {
-    title: 'Collaborative Space',
+    title: 'Espace collaboratif',
     icon: '◆',
     description: (
       <>
-        A physical and digital environment where diverse minds converge.
-        Engineers, artists, scientists, and entrepreneurs working together
-        on projects that matter.
+        Un environnement physique et numérique où convergent des esprits diversifiés.
+        Ingénieurs, artistes, scientifiques et entrepreneurs travaillent ensemble
+        sur des projets significatifs.
       </>
     ),
   },
   {
-    title: 'Open Knowledge',
+    title: 'Savoir ouvert',
     icon: '◇',
     description: (
       <>
-        Sharing expertise, tools, and resources freely. Building a community
-        where learning is continuous and knowledge flows without barriers.
+        Partage libre d'expertise, d'outils et de ressources. Construction d'une communauté
+        où l'apprentissage est continu et où le savoir circule sans barrières.
       </>
     ),
   },
   {
-    title: 'Experimental Culture',
+    title: 'Culture expérimentale',
     icon: '◈',
     description: (
       <>
-        A space for experimentation, prototyping, and pushing boundaries.
-        Where failure is learning and innovation is encouraged.
+        Un espace dédié à l'expérimentation, au prototypage et au dépassement des limites.
+        Où l'échec est apprentissage et l'innovation est encouragée.
       </>
     ),
   },

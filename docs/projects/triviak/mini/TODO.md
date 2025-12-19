@@ -1,36 +1,36 @@
 # Triviak Mini - TODO
 
-## Table of Contents
+## Sommaire
 
-- [Current Tasks](#current-tasks)
-  - [High Priority](#high-priority)
-  - [Medium Priority](#medium-priority)
-  - [Low Priority](#low-priority)
-- [Completed Tasks](#completed-tasks)
+- [Tâches en cours](#tâches-en-cours)
+  - [Priorité élevée](#priorité-élevée)
+  - [Priorité moyenne](#priorité-moyenne)
+  - [Priorité basse](#priorité-basse)
+- [Tâches terminées](#tâches-terminées)
 - [Notes](#notes)
 
-## Current Tasks
+## Tâches en cours
 
-### High Priority
-- [ ] Define project scope and objectives
-- [ ] Set up development environment
-- [ ] Create initial documentation
+### Priorité élevée
+- [ ] Définir la portée et les objectifs du projet
+- [ ] Configurer l'environnement de développement
+- [ ] Créer la documentation initiale
 
-### Medium Priority
-- [ ] Establish coding standards
-- [ ] Set up CI/CD pipeline
-- [ ] Create test suite
+### Priorité moyenne
+- [ ] Établir les normes de codage
+- [ ] Configurer le pipeline CI/CD
+- [ ] Créer la suite de tests
 
-### Low Priority
-- [ ] Add examples and tutorials
-- [ ] Improve documentation
-- [ ] Add more features
+### Priorité basse
+- [ ] Ajouter des exemples et des tutoriels
+- [ ] Améliorer la documentation
+- [ ] Ajouter davantage de fonctionnalités
 
-## Completed Tasks
+## Tâches terminées
 
-- [x] Created project directory structure
-- [x] Added initial documentation files
+- [x] Structure de répertoires du projet créée
+- [x] Fichiers de documentation initiaux ajoutés
 
 ## Notes
 
-Add any additional notes or considerations here.
+Ajoutez toutes notes ou considérations supplémentaires ici.

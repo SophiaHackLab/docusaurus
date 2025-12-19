@@ -1,0 +1,8 @@
+{
+  "label": "Projets",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "description": "Découvrez les projets développés au sein du SophiaHackLab."
+  }
+}

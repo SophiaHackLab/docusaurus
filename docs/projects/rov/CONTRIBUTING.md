@@ -1,70 +1,70 @@
-# Contributing to ROV Project
+# Contribuer au projet ROV
 
-## Table of Contents
+## Sommaire
 
-- [How to Contribute](#how-to-contribute)
-- [Ways to Contribute](#ways-to-contribute)
-  - [Design & Engineering](#design--engineering)
-  - [Software & Control](#software--control)
-  - [Fabrication & Building](#fabrication--building)
+- [Comment contribuer](#comment-contribuer)
+- [Façons de contribuer](#façons-de-contribuer)
+  - [Conception & Ingénierie](#conception--ingénierie)
+  - [Logiciel & Contrôle](#logiciel--contrôle)
+  - [Fabrication & Construction](#fabrication--construction)
   - [Documentation & Communication](#documentation--communication)
-- [Getting Started](#getting-started)
-- [Project Guidelines](#project-guidelines)
+- [Pour commencer](#pour-commencer)
+- [Directives du projet](#directives-du-projet)
 - [Contact](#contact)
-- [Questions?](#questions)
+- [Questions ?](#questions-)
 
-## How to Contribute
+## Comment contribuer
 
-The ROV project welcomes contributors from all backgrounds - engineers, artists, scientists, and enthusiasts. Whether you're experienced or just curious, there's a place for you!
+Le projet ROV accueille des contributeurs de tous horizons - ingénieurs, artistes, scientifiques et passionnés. Que vous soyez expérimenté ou simplement curieux, il y a une place pour vous!
 
-## Ways to Contribute
+## Façons de contribuer
 
-### Design & Engineering
-- Mechanical design improvements
-- Electronics and circuit design
-- 3D modeling and CAD work
-- Material selection and testing
+### Conception & Ingénierie
+- Améliorations de la conception mécanique
+- Conception électronique et de circuits
+- Modélisation 3D et travail CAO
+- Sélection et test des matériaux
 
-### Software & Control
-- Control system development
-- User interface design
-- Telemetry and data logging
-- Computer vision and image processing
+### Logiciel & Contrôle
+- Développement de systèmes de contrôle
+- Conception d'interface utilisateur
+- Télémétrie et enregistrement de données
+- Vision par ordinateur et traitement d'images
 
-### Fabrication & Building
-- 3D printing and manufacturing
-- Soldering and assembly
-- Testing and troubleshooting
-- Waterproofing techniques
+### Fabrication & Construction
+- Impression 3D et fabrication
+- Soudure et assemblage
+- Tests et dépannage
+- Techniques d'étanchéité
 
 ### Documentation & Communication
-- Build logs and tutorials
-- Photography and videography
-- Testing documentation
-- Knowledge sharing
+- Journaux de construction et tutoriels
+- Photographie et vidéographie
+- Documentation des tests
+- Partage de connaissances
 
-## Getting Started
+## Pour commencer
 
-1. Visit SophiaHackLab at our Sophia-Antipolis location
-2. Join our Discord community
-3. Attend ROV project meetings
-4. Review existing documentation
-5. Pick a task or propose new ideas
+1. Visitez SophiaHackLab à notre emplacement de Sophia-Antipolis
+2. Rejoignez notre communauté Discord
+3. Assistez aux réunions du projet ROV
+4. Consultez la documentation existante
+5. Choisissez une tâche ou proposez de nouvelles idées
 
-## Project Guidelines
+## Directives du projet
 
-- **Safety first** - especially when working with electronics and water
-- **Document your work** - help others learn from your experience
-- **Collaborate openly** - share ideas and ask for help
-- **Test thoroughly** - ensure reliability before water deployment
-- **Learn and teach** - embrace the collaborative spirit of SHL
+- **La sécurité d'abord** - surtout lors du travail avec l'électronique et l'eau
+- **Documentez votre travail** - aidez les autres à apprendre de votre expérience
+- **Collaborez ouvertement** - partagez vos idées et demandez de l'aide
+- **Testez minutieusement** - assurez la fiabilité avant le déploiement dans l'eau
+- **Apprenez et enseignez** - adoptez l'esprit collaboratif de SHL
 
 ## Contact
 
-- Discord: Join our server and look for the ROV channel
+- Discord: Rejoignez notre serveur et cherchez le canal ROV
 - Email: crew@shl.contact
-- Visit: Space Antipolis, Building 9, Sophia-Antipolis
+- Visite: Space Antipolis, Bâtiment 9, Sophia-Antipolis
 
-## Questions?
+## Questions ?
 
-Don't hesitate to ask questions - everyone is here to learn and share!
+N'hésitez pas à poser des questions - tout le monde est là pour apprendre et partager!

@@ -24,7 +24,7 @@ test.describe('Homepage', () => {
     await page.goto('/');
 
     // Check for docs link
-    const docsLink = page.locator('a:has-text("Tutorial")').first();
+    const docsLink = page.locator('a:has-text("Documentation")').first();
     await expect(docsLink).toBeVisible();
 
     // Check for blog link
@@ -40,6 +40,6 @@ test.describe('Homepage', () => {
     await page.goto('/');
 
     // Check for the tagline about collaborative hackerspace
-    await expect(page.locator('body')).toContainText('collaborative hackerspace');
+    await expect(page.locator('body')).toContainText('hackerspace collaboratif');
   });
 });

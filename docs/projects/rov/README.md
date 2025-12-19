@@ -1,40 +1,40 @@
 # ROV (Remotely Operated Vehicle)
 
-## Table of Contents
+## Sommaire
 
-- [Overview](#overview)
+- [Vue d'ensemble](#vue-densemble)
 - [Description](#description)
-- [Project Goals](#project-goals)
-- [Technical Areas](#technical-areas)
-- [Resources](#resources)
+- [Objectifs du projet](#objectifs-du-projet)
+- [Domaines techniques](#domaines-techniques)
+- [Ressources](#ressources)
 
-## Overview
+## Vue d'ensemble
 
-SophiaHackLab's ROV project - building and programming remotely operated underwater vehicles.
+Le projet ROV du SophiaHackLab - construction et programmation de véhicules sous-marins téléguidés.
 
 ## Description
 
-This project brings together engineers, artists, and scientists from our collaborative hackerspace to design, build, and operate ROVs. It's a perfect example of SHL's interdisciplinary approach, combining mechanical engineering, electronics, software development, and creative problem-solving.
+Ce projet rassemble des ingénieurs, des artistes et des scientifiques de notre hackerspace collaboratif pour concevoir, construire et opérer des ROV. C'est un exemple parfait de l'approche interdisciplinaire de SHL, combinant l'ingénierie mécanique, l'électronique, le développement logiciel et la résolution créative de problèmes.
 
-## Project Goals
+## Objectifs du projet
 
-- Design and build functional ROVs
-- Explore underwater environments
-- Develop control systems and telemetry
-- Document the build process for the community
-- Share knowledge and techniques with members
+- Concevoir et construire des ROV fonctionnels
+- Explorer les environnements sous-marins
+- Développer des systèmes de contrôle et de télémétrie
+- Documenter le processus de construction pour la communauté
+- Partager les connaissances et les techniques avec les membres
 
-## Technical Areas
+## Domaines techniques
 
-- Mechanical design and fabrication
-- Waterproofing and pressure management
-- Electronics and motor control
-- Communication and telemetry systems
-- Software and control interfaces
-- Camera systems and lighting
+- Conception et fabrication mécanique
+- Étanchéité et gestion de la pression
+- Électronique et contrôle des moteurs
+- Systèmes de communication et de télémétrie
+- Logiciel et interfaces de contrôle
+- Systèmes de caméra et d'éclairage
 
-## Resources
+## Ressources
 
-- Project repository: [Link to be added]
-- Build documentation: [Link to be added]
+- Dépôt du projet: [Lien à ajouter]
+- Documentation de construction: [Lien à ajouter]
 - SophiaHackLab: https://www.shl.contact/

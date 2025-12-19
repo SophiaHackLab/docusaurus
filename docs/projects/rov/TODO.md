@@ -1,97 +1,97 @@
-# ROV Project - TODO
+# Projet ROV - TODO
 
-## Table of Contents
+## Sommaire
 
-- [Design Phase](#design-phase)
-  - [High Priority](#high-priority)
-  - [Medium Priority](#medium-priority)
-  - [Low Priority](#low-priority)
-- [Build Phase](#build-phase)
-  - [Mechanical](#mechanical)
-  - [Electronics](#electronics)
-  - [Software](#software)
-- [Testing Phase](#testing-phase)
+- [Phase de conception](#phase-de-conception)
+  - [Priorité haute](#priorité-haute)
+  - [Priorité moyenne](#priorité-moyenne)
+  - [Priorité basse](#priorité-basse)
+- [Phase de construction](#phase-de-construction)
+  - [Mécanique](#mécanique)
+  - [Électronique](#électronique)
+  - [Logiciel](#logiciel)
+- [Phase de tests](#phase-de-tests)
 - [Documentation](#documentation)
-- [Completed Tasks](#completed-tasks)
+- [Tâches terminées](#tâches-terminées)
 - [Notes](#notes)
-- [Future Ideas](#future-ideas)
+- [Idées futures](#idées-futures)
 
-## Design Phase
+## Phase de conception
 
-### High Priority
-- [ ] Define ROV specifications and requirements
-- [ ] Research existing ROV designs and components
-- [ ] Create initial mechanical design
-- [ ] Select motors and propulsion system
-- [ ] Design electronics architecture
+### Priorité haute
+- [ ] Définir les spécifications et exigences du ROV
+- [ ] Rechercher les conceptions et composants de ROV existants
+- [ ] Créer la conception mécanique initiale
+- [ ] Sélectionner les moteurs et le système de propulsion
+- [ ] Concevoir l'architecture électronique
 
-### Medium Priority
-- [ ] Design waterproof housing
-- [ ] Plan power distribution system
-- [ ] Design camera mounting system
-- [ ] Plan control system architecture
-- [ ] Create bill of materials (BOM)
+### Priorité moyenne
+- [ ] Concevoir le boîtier étanche
+- [ ] Planifier le système de distribution d'alimentation
+- [ ] Concevoir le système de montage de caméra
+- [ ] Planifier l'architecture du système de contrôle
+- [ ] Créer la nomenclature (BOM)
 
-### Low Priority
-- [ ] Design LED lighting system
-- [ ] Plan upgrade paths
-- [ ] Consider modular design options
+### Priorité basse
+- [ ] Concevoir le système d'éclairage LED
+- [ ] Planifier les voies d'amélioration
+- [ ] Considérer les options de conception modulaire
 
-## Build Phase
+## Phase de construction
 
-### Mechanical
-- [ ] Fabricate main frame/chassis
-- [ ] Build waterproof enclosures
-- [ ] Install motors and propellers
-- [ ] Mount cameras and sensors
-- [ ] Install ballast system
+### Mécanique
+- [ ] Fabriquer le châssis/structure principal
+- [ ] Construire les enceintes étanches
+- [ ] Installer les moteurs et les hélices
+- [ ] Monter les caméras et les capteurs
+- [ ] Installer le système de ballast
 
-### Electronics
-- [ ] Build power distribution board
-- [ ] Assemble motor controllers
-- [ ] Install and test cameras
-- [ ] Wire communication system
-- [ ] Implement safety systems
+### Électronique
+- [ ] Construire la carte de distribution d'alimentation
+- [ ] Assembler les contrôleurs de moteurs
+- [ ] Installer et tester les caméras
+- [ ] Câbler le système de communication
+- [ ] Mettre en œuvre les systèmes de sécurité
 
-### Software
-- [ ] Develop control software
-- [ ] Create user interface
-- [ ] Implement telemetry system
-- [ ] Add video streaming
-- [ ] Develop data logging
+### Logiciel
+- [ ] Développer le logiciel de contrôle
+- [ ] Créer l'interface utilisateur
+- [ ] Implémenter le système de télémétrie
+- [ ] Ajouter le streaming vidéo
+- [ ] Développer l'enregistrement de données
 
-## Testing Phase
+## Phase de tests
 
-- [ ] Dry testing of all systems
-- [ ] Initial pool testing
-- [ ] Waterproofing verification
-- [ ] Performance testing
-- [ ] Endurance testing
-- [ ] Documentation of test results
+- [ ] Tests à sec de tous les systèmes
+- [ ] Tests initiaux en piscine
+- [ ] Vérification de l'étanchéité
+- [ ] Tests de performance
+- [ ] Tests d'endurance
+- [ ] Documentation des résultats de tests
 
 ## Documentation
 
-- [ ] Create assembly guide
-- [ ] Document electrical schematics
-- [ ] Write software documentation
-- [ ] Create user manual
-- [ ] Produce video tutorials
-- [ ] Share lessons learned
+- [ ] Créer un guide d'assemblage
+- [ ] Documenter les schémas électriques
+- [ ] Rédiger la documentation logicielle
+- [ ] Créer un manuel d'utilisateur
+- [ ] Produire des tutoriels vidéo
+- [ ] Partager les leçons apprises
 
-## Completed Tasks
+## Tâches terminées
 
-- [x] Created project directory structure
-- [x] Added initial documentation files
-- [x] Defined project scope
+- [x] Création de la structure des répertoires du projet
+- [x] Ajout des fichiers de documentation initiaux
+- [x] Définition de la portée du projet
 
 ## Notes
 
-This project embodies SHL's collaborative spirit - bringing together diverse skills from our community of engineers, artists, and scientists to create something amazing. Remember to document your progress and share knowledge with the community!
+Ce projet incarne l'esprit collaboratif de SHL - rassemblant des compétences diverses de notre communauté d'ingénieurs, d'artistes et de scientifiques pour créer quelque chose d'extraordinaire. N'oubliez pas de documenter vos progrès et de partager vos connaissances avec la communauté!
 
-## Future Ideas
+## Idées futures
 
-- Autonomous navigation
-- Advanced sensors (sonar, depth, temperature)
-- Robotic manipulator arm
-- Longer tether or wireless communication
-- Multi-ROV coordination
+- Navigation autonome
+- Capteurs avancés (sonar, profondeur, température)
+- Bras manipulateur robotique
+- Câble plus long ou communication sans fil
+- Coordination multi-ROV
