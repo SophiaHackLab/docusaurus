@@ -1,0 +1,74 @@
+hackerspace:
+  label: Hackerspace
+  permalink: /hackerspace
+  description: Articles about hackerspaces and maker culture
+
+association:
+  label: Association
+  permalink: /association
+  description: Community and association news
+
+don:
+  label: Don
+  permalink: /don
+  description: Fundraising and donations
+
+générosité:
+  label: Générosité
+  permalink: /generosite
+  description: Generosity and community support
+
+WeAreOpen:
+  label: We Are Open
+  permalink: /weareopen
+  description: Open culture and accessibility
+
+innovation:
+  label: Innovation
+  permalink: /innovation
+  description: Innovation and technology
+
+catalyseur:
+  label: Catalyseur
+  permalink: /catalyseur
+  description: Ecosystem catalyst
+
+SHL:
+  label: SHL
+  permalink: /shl
+  description: SophiaHackLab news and updates
+
+SophiaHackLab:
+  label: SophiaHackLab
+  permalink: /sophiahacklab
+  description: SophiaHackLab
+
+ecosysteme:
+  label: Écosystème
+  permalink: /ecosysteme
+  description: Tech ecosystem
+
+SophiaAntipolis:
+  label: Sophia Antipolis
+  permalink: /sophiaantipolis
+  description: Sophia Antipolis region
+
+OpenTalks:
+  label: Open Talks
+  permalink: /opentalks
+  description: Open Talks events series
+
+Rust:
+  label: Rust
+  permalink: /rust
+  description: Rust programming language
+
+événement:
+  label: Événement
+  permalink: /evenement
+  description: Events and meetups
+
+programmation:
+  label: Programmation
+  permalink: /programmation
+  description: Programming and software development
