@@ -35,7 +35,7 @@ jobs:
       - name: Build website
         run: npm run build
         env:
-          GITHUB_ACTIONS: true
+          BUILD_FOR_GITHUB_PAGES: true
 
       - name: Upload build artifact
         uses: actions/upload-pages-artifact@v3

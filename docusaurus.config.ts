@@ -7,7 +7,8 @@ import type * as Preset from '@docusaurus/preset-classic';
 // Environment-based configuration
 // Use '/' for local development, '/docusaurus/' for GitHub Pages
 const isProduction = process.env.NODE_ENV === 'production';
-const isGitHubPages = process.env.GITHUB_ACTIONS === 'true';
+// Only use GitHub Pages baseUrl when explicitly building for deployment (not for testing)
+const isGitHubPages = process.env.BUILD_FOR_GITHUB_PAGES === 'true';
 
 const config: Config = {
   title: 'SophiaHackLab',
