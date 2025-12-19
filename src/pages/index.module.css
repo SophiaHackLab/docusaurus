@@ -1,23 +1,98 @@
 /**
- * CSS files with the .module.css suffix will be treated as CSS modules
- * and scoped locally.
+ * SHL Home Page Styles - Ultra-Minimal Monochrome
  */
 
 .heroBanner {
-  padding: 4rem 0;
+  padding: 8rem 0 6rem 0;
   text-align: center;
   position: relative;
   overflow: hidden;
+  background: #000000;
+  background-image: linear-gradient(180deg, #000000 0%, #0a0a0a 100%);
+  border-bottom: 1px solid #2a2a2a;
 }
 
 @media screen and (max-width: 996px) {
   .heroBanner {
-    padding: 2rem;
+    padding: 4rem 0 3rem 0;
   }
 }
 
+/* Hero Title Styling */
+.heroTitle {
+  font-size: 4rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: #ffffff;
+  margin-bottom: 1.5rem;
+  line-height: 1.1;
+}
+
+@media screen and (max-width: 996px) {
+  .heroTitle {
+    font-size: 2.5rem;
+  }
+}
+
+/* Hero Tagline Styling */
+.heroTagline {
+  font-size: 1.5rem;
+  font-weight: 300;
+  color: #a0a0a0;
+  max-width: 700px;
+  margin: 0 auto 3rem auto;
+  line-height: 1.6;
+  letter-spacing: 0.01em;
+}
+
+@media screen and (max-width: 996px) {
+  .heroTagline {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+  }
+}
+
+/* Button Container */
 .buttons {
   display: flex;
   align-items: center;
   justify-content: center;
+  gap: 1rem;
+}
+
+/* Hero Button Styling */
+.heroButton {
+  background-color: #ffffff;
+  color: #000000;
+  border: 2px solid #ffffff;
+  padding: 0.875rem 2.5rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  border-radius: 0;
+  transition: all 0.2s ease-in-out;
+}
+
+.heroButton:hover {
+  background-color: #000000;
+  color: #ffffff;
+  border-color: #ffffff;
+  text-decoration: none;
+}
+
+@media screen and (max-width: 996px) {
+  .heroButton {
+    padding: 0.75rem 2rem;
+    font-size: 1rem;
+  }
+}
+
+/* Remove any default Docusaurus styling */
+.heroBanner :global(.hero__title) {
+  color: #ffffff;
+}
+
+.heroBanner :global(.hero__subtitle) {
+  color: #a0a0a0;
 }

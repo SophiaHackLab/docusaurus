@@ -1,5 +1,12 @@
 # Fête de la Science
 
+## Table of Contents
+
+- [Overview](#overview)
+- [Description](#description)
+- [Objectives](#objectives)
+- [Resources](#resources)
+
 ## Overview
 
 SophiaHackLab's participation in the Fête de la Science - an annual science festival celebrating scientific discovery and innovation.

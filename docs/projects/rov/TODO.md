@@ -1,5 +1,21 @@
 # ROV Project - TODO
 
+## Table of Contents
+
+- [Design Phase](#design-phase)
+  - [High Priority](#high-priority)
+  - [Medium Priority](#medium-priority)
+  - [Low Priority](#low-priority)
+- [Build Phase](#build-phase)
+  - [Mechanical](#mechanical)
+  - [Electronics](#electronics)
+  - [Software](#software)
+- [Testing Phase](#testing-phase)
+- [Documentation](#documentation)
+- [Completed Tasks](#completed-tasks)
+- [Notes](#notes)
+- [Future Ideas](#future-ideas)
+
 ## Design Phase
 
 ### High Priority

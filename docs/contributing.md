@@ -167,6 +167,31 @@ We welcome contributions in many forms:
    - Fill in the PR template
    - Submit for review
 
+### Contribution Workflow Diagram
+
+```mermaid
+graph TD
+    A[Start: Fork Repository] --> B[Clone to Local]
+    B --> C[Create Feature Branch]
+    C --> D[Make Changes]
+    D --> E[Test Locally]
+    E --> F{Tests Pass?}
+    F -->|No| D
+    F -->|Yes| G[Commit Changes]
+    G --> H[Push to GitHub]
+    H --> I[Create Pull Request]
+    I --> J[CI Tests Run]
+    J --> K{Tests Pass?}
+    K -->|No| L[Fix Issues]
+    L --> D
+    K -->|Yes| M[Code Review]
+    M --> N{Approved?}
+    N -->|Changes Requested| D
+    N -->|Yes| O[Merge to Main]
+    O --> P[Deploy to GitHub Pages]
+    P --> Q[End: Contribution Complete]
+```
+
 ---
 
 ## Adding New Projects

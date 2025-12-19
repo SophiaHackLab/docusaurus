@@ -1,5 +1,13 @@
 # Contributing to Fête de la Science
 
+## Table of Contents
+
+- [How to Contribute](#how-to-contribute)
+- [Ways to Contribute](#ways-to-contribute)
+- [Getting Started](#getting-started)
+- [Community Guidelines](#community-guidelines)
+- [Questions?](#questions)
+
 ## How to Contribute
 
 We welcome all SophiaHackLab members and community supporters to contribute to our Fête de la Science activities!

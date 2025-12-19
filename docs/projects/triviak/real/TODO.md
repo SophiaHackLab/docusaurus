@@ -1,5 +1,14 @@
 # Triviak Real - TODO
 
+## Table of Contents
+
+- [Current Tasks](#current-tasks)
+  - [High Priority](#high-priority)
+  - [Medium Priority](#medium-priority)
+  - [Low Priority](#low-priority)
+- [Completed Tasks](#completed-tasks)
+- [Notes](#notes)
+
 ## Current Tasks
 
 ### High Priority

@@ -1,5 +1,18 @@
 # Contributing to ROV Project
 
+## Table of Contents
+
+- [How to Contribute](#how-to-contribute)
+- [Ways to Contribute](#ways-to-contribute)
+  - [Design & Engineering](#design--engineering)
+  - [Software & Control](#software--control)
+  - [Fabrication & Building](#fabrication--building)
+  - [Documentation & Communication](#documentation--communication)
+- [Getting Started](#getting-started)
+- [Project Guidelines](#project-guidelines)
+- [Contact](#contact)
+- [Questions?](#questions)
+
 ## How to Contribute
 
 The ROV project welcomes contributors from all backgrounds - engineers, artists, scientists, and enthusiasts. Whether you're experienced or just curious, there's a place for you!

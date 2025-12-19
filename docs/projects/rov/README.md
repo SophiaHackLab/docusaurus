@@ -1,5 +1,13 @@
 # ROV (Remotely Operated Vehicle)
 
+## Table of Contents
+
+- [Overview](#overview)
+- [Description](#description)
+- [Project Goals](#project-goals)
+- [Technical Areas](#technical-areas)
+- [Resources](#resources)
+
 ## Overview
 
 SophiaHackLab's ROV project - building and programming remotely operated underwater vehicles.

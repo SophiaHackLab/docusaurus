@@ -1,5 +1,13 @@
 # Contributing to Triviak Mini
 
+## Table of Contents
+
+- [How to Contribute](#how-to-contribute)
+- [Getting Started](#getting-started)
+- [Code Standards](#code-standards)
+- [Reporting Issues](#reporting-issues)
+- [Questions?](#questions)
+
 ## How to Contribute
 
 We welcome contributions to Triviak Mini! Here's how you can help:

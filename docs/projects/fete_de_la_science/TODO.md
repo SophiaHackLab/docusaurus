@@ -1,5 +1,16 @@
 # Fête de la Science - TODO
 
+## Table of Contents
+
+- [Pre-Event Planning](#pre-event-planning)
+  - [High Priority](#high-priority)
+  - [Medium Priority](#medium-priority)
+  - [Low Priority](#low-priority)
+- [During Event](#during-event)
+- [Post-Event](#post-event)
+- [Completed Tasks](#completed-tasks)
+- [Notes](#notes)
+
 ## Pre-Event Planning
 
 ### High Priority
