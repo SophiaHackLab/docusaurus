@@ -31,6 +31,8 @@ jobs:
         run: npx playwright install --with-deps
 
       - name: Build Docusaurus
+        env:
+          GITHUB_ACTIONS: false
         run: npm run build
 
       - name: Run Playwright tests
