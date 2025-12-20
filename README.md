@@ -127,14 +127,18 @@ We use two automated workflows:
 - **Status:** [![Deploy](https://github.com/SophiaHackLab/docusaurus/actions/workflows/deploy.yml/badge.svg)](https://github.com/SophiaHackLab/docusaurus/actions/workflows/deploy.yml)
 
 **2. E2E Test Workflow** (`.github/workflows/test.yml`)
-- **Trigger:** Push to `main`, Pull requests
+- **Trigger:** Push to `main`, Pull requests, manual dispatch
 - **Steps:**
   1. Checkout code
-  2. Setup Node.js and Playwright
-  3. Build and serve Docusaurus
-  4. Run e2e tests (69 tests × 3 browsers)
-  5. Generate JUnit XML and HTML reports
-  6. Upload test artifacts
+  2. Setup Node.js 20 with npm cache
+  3. Install dependencies with `npm ci`
+  4. Install Playwright browsers with dependencies
+  5. Build Docusaurus
+  6. Run Playwright tests with JUnit, HTML, and list reporters
+  7. Upload test results (JUnit XML and HTML)
+  8. Upload screenshots on failure
+  9. Publish test summary to GitHub
+- **Timeout:** 15 minutes maximum
 - **Reports:** Available as GitHub Actions artifacts for 30 days
 - **Status:** [![Tests](https://github.com/SophiaHackLab/docusaurus/actions/workflows/test.yml/badge.svg)](https://github.com/SophiaHackLab/docusaurus/actions/workflows/test.yml)
 

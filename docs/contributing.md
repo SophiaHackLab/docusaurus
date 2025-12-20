@@ -41,8 +41,8 @@ Bienvenue dans le dépôt de documentation du SophiaHackLab!
 ### Option 2: Configuration de développement local (pour les modifications complexes)
 
 **Prérequis:**
-- Node.js 18+ (version 20 recommandée)
-- npm 9+
+- Node.js 20+
+- npm 10+
 - Git
 - Connaissance de base de Markdown
 
@@ -87,7 +87,7 @@ npm run test:report  # Voir le rapport HTML des tests
 
 ### Configuration des tests Playwright
 
-Notre suite de tests s'exécute sur 3 navigateurs (Chromium, Firefox, WebKit) et vérifie 69 scénarios.
+Notre suite de tests contient 23 tests qui s'exécutent sur 3 navigateurs (Chromium, Firefox, WebKit), soit 69 exécutions au total.
 
 **Navigateurs Playwright:**
 ```bash
@@ -95,8 +95,8 @@ npx playwright install --with-deps
 ```
 
 **Exigences de test:**
-- ✅ Taux de réussite minimum: 95% (66/69 tests)
-- ✅ Tests réussis sur les 3 navigateurs
+- ✅ Tous les tests doivent passer (23 tests × 3 navigateurs = 69 exécutions)
+- ✅ Tests réussis sur les 3 navigateurs (Chromium, Firefox, WebKit)
 - ✅ Construction sans erreur
 - ✅ Aucun lien brisé
 
@@ -371,8 +371,8 @@ Votre PR doit:
 
 1. **Vérifications automatisées** exécutées via GitHub Actions:
    - Vérification de la construction
-   - Tests E2E (69 tests × 3 navigateurs)
-   - Génération de rapport de test
+   - Tests E2E (23 tests sur 3 navigateurs = 69 exécutions)
+   - Génération de rapports de test (JUnit XML et HTML)
 
 2. **Révision manuelle** par les mainteneurs:
    - Qualité du code
@@ -431,9 +431,8 @@ Si vous vivez ou êtes témoin d'un comportement inacceptable:
 
 ### Documentation du projet
 
-- [README.md](https://github.com/SophiaHackLab/docusaurus/blob/main/README.md) - Vue d'ensemble
-- [DEPLOYMENT.md](https://github.com/SophiaHackLab/docusaurus/blob/main/DEPLOYMENT.md) - Déploiement
-- [PROJECT_SUMMARY.md](https://github.com/SophiaHackLab/docusaurus/blob/main/PROJECT_SUMMARY.md) - Résumé complet
+- [README.md](https://github.com/SophiaHackLab/docusaurus/blob/main/README.md) - Vue d'ensemble du projet et configuration
+- [DEPLOYMENT.md](https://github.com/SophiaHackLab/docusaurus/blob/main/DEPLOYMENT.md) - Instructions de déploiement
 
 ### Documentation externe
 
