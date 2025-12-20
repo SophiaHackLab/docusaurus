@@ -13,6 +13,7 @@ Bienvenue dans le dépôt de documentation du SophiaHackLab!
 - [Démarrage rapide](#démarrage-rapide)
 - [Configuration de développement](#configuration-de-développement)
 - [Guide de contribution](#guide-de-contribution)
+- [Contribuer au blog](#contribuer-au-blog)
 - [Ajouter de nouveaux projets](#ajouter-de-nouveaux-projets)
 - [Standards de documentation](#standards-de-documentation)
 - [Processus de Pull Request](#processus-de-pull-request)
@@ -127,9 +128,10 @@ npm install            # Mettre à jour les dépendances
 
 ## Guide de contribution
 
-### Types de contributions acceptées
+### Types de contributions
 
 - 📝 **Documentation** - Corriger, clarifier, ajouter des exemples
+- ✍️ **Blog** - Rédiger des articles, tutoriels, actualités
 - 🎯 **Projets** - Ajouter ou mettre à jour la documentation de projet
 - ✨ **Fonctionnalités** - Améliorer le site
 - 🐛 **Corrections** - Liens brisés, formatage, fautes de frappe
@@ -195,6 +197,124 @@ git pull origin main
 git checkout your-branch
 git rebase main
 ```
+
+---
+
+## Contribuer au blog
+
+Le blog du SophiaHackLab est un espace pour partager des actualités, des tutoriels, des retours d'expérience et des annonces liées à notre communauté.
+
+### Créer un article de blog
+
+**1. Structure d'un article:**
+
+Créez un fichier dans `blog/` avec le format: `YYYY-MM-DD-titre-article.md`
+
+```markdown
+---
+slug: titre-court-url
+title: Titre complet de l'article
+authors: [nom_auteur]
+tags: [tag1, tag2, tag3]
+date: 2025-01-15
+---
+
+Résumé court de l'article visible dans la liste. Cette première section s'affiche comme aperçu.
+
+<!--truncate-->
+
+Le contenu complet de l'article commence ici après le marqueur `<!--truncate-->`.
+
+## Section 1
+Votre contenu...
+
+## Section 2
+Plus de contenu...
+```
+
+**2. Configurer votre profil d'auteur:**
+
+Ajoutez votre profil dans `blog/authors.yml`:
+
+```yaml
+nom_auteur:
+  name: Prénom Nom
+  title: Votre titre/rôle
+  url: https://votre-site.com  # optionnel
+  image_url: /img/authors/votre-photo.jpg  # optionnel
+  email: votre@email.com  # optionnel
+  socials:
+    github: votre-username  # optionnel
+    twitter: votre-handle  # optionnel
+    linkedin: votre-profile  # optionnel
+```
+
+**3. Gérer les tags:**
+
+Les tags permettent de catégoriser les articles. Ajoutez-les dans `blog/tags.yml`:
+
+```yaml
+nouveau-tag:
+  label: "Libellé du Tag"
+  description: "Description du tag pour le SEO"
+  permalink: "/nouveau-tag"  # optionnel
+```
+
+**Tags existants:** événements, projets, communauté, tutoriel, actualités, open-source, rust, etc.
+
+### Bonnes pratiques pour les articles
+
+**Contenu:**
+- Titre clair et descriptif (50-60 caractères max)
+- Résumé engageant avant `<!--truncate-->`
+- Structure avec des titres H2/H3 pour faciliter la navigation
+- Contenu de qualité, bien relu et sans fautes
+- Exemples de code avec coloration syntaxique
+
+**Images:**
+- Placez les images dans `static/img/blog/YYYY/nom-article/`
+- Utilisez des images optimisées (compression, taille appropriée)
+- Référencez: `![Description](/img/blog/2025/nom-article/image.jpg)`
+- Ajoutez toujours un texte alternatif descriptif
+
+**SEO et métadonnées:**
+- Slug court et descriptif
+- Tags pertinents (3-5 maximum)
+- Description/résumé captivant
+
+**Exemples d'articles:**
+- Annonces d'événements
+- Tutoriels techniques
+- Retours sur des projets
+- Actualités de la communauté
+- Guides et how-tos
+
+### Workflow de publication
+
+**1. Créer et prévisualiser:**
+```bash
+# Créer votre article
+touch blog/2025-01-15-titre-article.md
+
+# Démarrer le serveur de développement
+npm start
+
+# Accéder au blog: http://localhost:3000/blog
+```
+
+**2. Tester:**
+```bash
+# Vérifier que les tests passent (incluant les tests de blog)
+npm run test:local
+```
+
+**3. Soumettre:**
+- Créer une branche: `git checkout -b blog/titre-article`
+- Commit: `git commit -m "blog: ajouter article sur [sujet]"`
+- Push et créer une Pull Request
+
+**4. Publication:**
+Une fois la PR approuvée et fusionnée, l'article sera automatiquement déployé sur le site.
 
 ---
 
@@ -462,17 +582,73 @@ Si vous vivez ou êtes témoin d'un comportement inacceptable:
 
 ```
 docusaurus/
-├── .github/workflows/      # CI/CD GitHub Actions
-├── docs/                   # Fichiers Markdown
-│   ├── intro.md
-│   └── projects/           # Documentation des projets
-├── src/                    # Composants React & pages
-├── static/                 # Ressources statiques (images)
-├── tests/                  # Tests E2E Playwright
-├── docusaurus.config.ts    # Configuration principale
-├── playwright.config.ts    # Configuration des tests
-└── package.json           # Dépendances et scripts
+├── .github/
+│   └── workflows/          # CI/CD GitHub Actions pour tests et déploiement
+├── blog/                   # Articles de blog
+│   ├── *.md                # Articles au format Markdown (YYYY-MM-DD-titre.md)
+│   ├── authors.yml         # Définition des auteurs du blog
+│   └── tags.yml            # Définition des tags pour catégoriser les articles
+├── docs/                   # Documentation principale
+│   ├── intro.md            # Page d'accueil de la documentation
+│   ├── contributing.md     # Ce fichier - guide de contribution
+│   └── projects/           # Documentation des projets du SophiaHackLab
+│       ├── rov/            # Projet Underwater ROV
+│       ├── fete_de_la_science/  # Fête de la Science
+│       └── triviak/        # Projet Triviak
+├── src/                    # Code source personnalisé
+│   ├── components/         # Composants React réutilisables
+│   ├── css/                # Styles CSS personnalisés
+│   └── pages/              # Pages React personnalisées (/, /about, etc.)
+├── static/                 # Ressources statiques
+│   ├── img/                # Images et icônes du site
+│   └── test-reports/       # Rapports de tests générés
+├── tests/                  # Suite de tests E2E
+│   ├── accessibility.spec.ts    # Tests d'accessibilité
+│   ├── blog.spec.ts            # Tests du blog
+│   ├── homepage.spec.ts        # Tests de la page d'accueil
+│   ├── navigation.spec.ts      # Tests de navigation
+│   └── projects.spec.ts        # Tests des pages projet
+├── build/                  # Site généré (production)
+├── .docusaurus/            # Cache et fichiers temporaires
+├── docusaurus.config.ts    # Configuration principale du site
+├── playwright.config.ts    # Configuration des tests E2E
+├── sidebars.ts             # Configuration de la barre latérale
+├── tsconfig.json           # Configuration TypeScript
+└── package.json           # Dépendances npm et scripts
 ```
+
+#### Description des répertoires clés
+
+**📝 Blog (`blog/`)**
+- Articles de blog au format Markdown
+- Nommage: `YYYY-MM-DD-titre-de-l-article.md`
+- Fichiers de configuration:
+  - `authors.yml` - Profils des auteurs (nom, titre, réseaux sociaux)
+  - `tags.yml` - Tags pour catégoriser les articles
+- Frontmatter requis: title, slug, authors, tags, date
+- Visible à l'URL `/blog` sur le site
+
+**📚 Documentation (`docs/`)**
+- `intro.md` - Page d'accueil de la section documentation
+- `contributing.md` - Guide de contribution (ce fichier)
+- `projects/` - Un sous-dossier par projet avec README.md et CONTRIBUTING.md
+- Organisation automatique dans la barre latérale
+- Visible à l'URL `/docs` sur le site
+
+**⚛️ Code source (`src/`)**
+- `components/` - Composants React réutilisables (header, footer, cards, etc.)
+- `pages/` - Pages personnalisées non générées par Docusaurus
+- `css/` - Feuilles de style CSS globales et personnalisées
+
+**🖼️ Ressources statiques (`static/`)**
+- Tous les fichiers servis tels quels (pas de traitement)
+- `img/` - Logos, icônes, images du site
+- Accessible via l'URL `/img/fichier.png`
+
+**🧪 Tests (`tests/`)**
+- Tests E2E avec Playwright
+- 23 tests × 3 navigateurs = 69 exécutions totales
+- Tests de navigation, accessibilité, blog, projets, etc.
 
 ### Référence rapide
 
