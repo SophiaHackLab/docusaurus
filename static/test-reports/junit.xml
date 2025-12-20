@@ -1,0 +1,158 @@
+<testsuites id="" name="" tests="69" failures="0" skipped="0" errors="0" time="79.94339599999999">
+<testsuite name="homepage.spec.ts" timestamp="2025-12-20T06:14:51.324Z" hostname="chromium" tests="4" failures="0" skipped="0" time="14.853" errors="0">
+<testcase name="Homepage › should load successfully" classname="homepage.spec.ts" time="4.241">
+</testcase>
+<testcase name="Homepage › should display SophiaHackLab branding" classname="homepage.spec.ts" time="3.059">
+</testcase>
+<testcase name="Homepage › should have working navigation links" classname="homepage.spec.ts" time="3.768">
+</testcase>
+<testcase name="Homepage › should display tagline" classname="homepage.spec.ts" time="3.785">
+</testcase>
+</testsuite>
+<testsuite name="projects.spec.ts" timestamp="2025-12-20T06:14:51.324Z" hostname="chromium" tests="15" failures="0" skipped="0" time="61.347" errors="0">
+<testcase name="Project Pages › should load ROV project page" classname="projects.spec.ts" time="4.215">
+</testcase>
+<testcase name="Project Pages › should display ROV project content" classname="projects.spec.ts" time="4.618">
+</testcase>
+<testcase name="Project Pages › should have related pages for ROV" classname="projects.spec.ts" time="3.99">
+</testcase>
+<testcase name="Project Pages › should load Triviak Real project page" classname="projects.spec.ts" time="3.789">
+</testcase>
+<testcase name="Project Pages › should display Triviak Real project content" classname="projects.spec.ts" time="3.889">
+</testcase>
+<testcase name="Project Pages › should have related pages for Triviak Real" classname="projects.spec.ts" time="3.37">
+</testcase>
+<testcase name="Project Pages › should load Triviak Mini project page" classname="projects.spec.ts" time="3.366">
+</testcase>
+<testcase name="Project Pages › should display Triviak Mini project content" classname="projects.spec.ts" time="3.331">
+</testcase>
+<testcase name="Project Pages › should have related pages for Triviak Mini" classname="projects.spec.ts" time="3.383">
+</testcase>
+<testcase name="Project Pages › should load Fête de la Science project page" classname="projects.spec.ts" time="3.596">
+</testcase>
+<testcase name="Project Pages › should display Fête de la Science project content" classname="projects.spec.ts" time="3.019">
+</testcase>
+<testcase name="Project Pages › should have related pages for Fête de la Science" classname="projects.spec.ts" time="3.186">
+</testcase>
+<testcase name="Project Pages › should render markdown content correctly" classname="projects.spec.ts" time="2.584">
+</testcase>
+<testcase name="Project Pages › should have CONTRIBUTING page for each project" classname="projects.spec.ts" time="8.15">
+</testcase>
+<testcase name="Project Pages › should have TODO page for each project" classname="projects.spec.ts" time="6.861">
+</testcase>
+</testsuite>
+<testsuite name="sidebar.spec.ts" timestamp="2025-12-20T06:14:51.324Z" hostname="chromium" tests="4" failures="0" skipped="0" time="12.132" errors="0">
+<testcase name="Sidebar Navigation › should display sidebar on docs page" classname="sidebar.spec.ts" time="2.615">
+</testcase>
+<testcase name="Sidebar Navigation › should have projects section in sidebar" classname="sidebar.spec.ts" time="3.019">
+</testcase>
+<testcase name="Sidebar Navigation › should navigate to project pages from sidebar" classname="sidebar.spec.ts" time="3.74">
+</testcase>
+<testcase name="Sidebar Navigation › should show nested menu structure" classname="sidebar.spec.ts" time="2.758">
+</testcase>
+</testsuite>
+<testsuite name="homepage.spec.ts" timestamp="2025-12-20T06:14:51.324Z" hostname="firefox" tests="4" failures="0" skipped="0" time="26.271" errors="0">
+<testcase name="Homepage › should load successfully" classname="homepage.spec.ts" time="4.728">
+</testcase>
+<testcase name="Homepage › should display SophiaHackLab branding" classname="homepage.spec.ts" time="7.075">
+</testcase>
+<testcase name="Homepage › should have working navigation links" classname="homepage.spec.ts" time="5.465">
+</testcase>
+<testcase name="Homepage › should display tagline" classname="homepage.spec.ts" time="9.003">
+</testcase>
+</testsuite>
+<testsuite name="projects.spec.ts" timestamp="2025-12-20T06:14:51.324Z" hostname="firefox" tests="15" failures="0" skipped="0" time="90.61" errors="0">
+<testcase name="Project Pages › should load ROV project page" classname="projects.spec.ts" time="10.553">
+</testcase>
+<testcase name="Project Pages › should display ROV project content" classname="projects.spec.ts" time="9.532">
+</testcase>
+<testcase name="Project Pages › should have related pages for ROV" classname="projects.spec.ts" time="5.621">
+</testcase>
+<testcase name="Project Pages › should load Triviak Real project page" classname="projects.spec.ts" time="5.636">
+</testcase>
+<testcase name="Project Pages › should display Triviak Real project content" classname="projects.spec.ts" time="5.958">
+</testcase>
+<testcase name="Project Pages › should have related pages for Triviak Real" classname="projects.spec.ts" time="5.795">
+</testcase>
+<testcase name="Project Pages › should load Triviak Mini project page" classname="projects.spec.ts" time="5.067">
+</testcase>
+<testcase name="Project Pages › should display Triviak Mini project content" classname="projects.spec.ts" time="4.43">
+</testcase>
+<testcase name="Project Pages › should have related pages for Triviak Mini" classname="projects.spec.ts" time="4.592">
+</testcase>
+<testcase name="Project Pages › should load Fête de la Science project page" classname="projects.spec.ts" time="3.953">
+</testcase>
+<testcase name="Project Pages › should display Fête de la Science project content" classname="projects.spec.ts" time="3.772">
+</testcase>
+<testcase name="Project Pages › should have related pages for Fête de la Science" classname="projects.spec.ts" time="3.61">
+</testcase>
+<testcase name="Project Pages › should render markdown content correctly" classname="projects.spec.ts" time="3.329">
+</testcase>
+<testcase name="Project Pages › should have CONTRIBUTING page for each project" classname="projects.spec.ts" time="9.854">
+</testcase>
+<testcase name="Project Pages › should have TODO page for each project" classname="projects.spec.ts" time="8.908">
+</testcase>
+</testsuite>
+<testsuite name="sidebar.spec.ts" timestamp="2025-12-20T06:14:51.324Z" hostname="firefox" tests="4" failures="0" skipped="0" time="13.424" errors="0">
+<testcase name="Sidebar Navigation › should display sidebar on docs page" classname="sidebar.spec.ts" time="3.117">
+</testcase>
+<testcase name="Sidebar Navigation › should have projects section in sidebar" classname="sidebar.spec.ts" time="3.13">
+</testcase>
+<testcase name="Sidebar Navigation › should navigate to project pages from sidebar" classname="sidebar.spec.ts" time="3.95">
+</testcase>
+<testcase name="Sidebar Navigation › should show nested menu structure" classname="sidebar.spec.ts" time="3.227">
+</testcase>
+</testsuite>
+<testsuite name="homepage.spec.ts" timestamp="2025-12-20T06:14:51.324Z" hostname="webkit" tests="4" failures="0" skipped="0" time="17.346" errors="0">
+<testcase name="Homepage › should load successfully" classname="homepage.spec.ts" time="4.582">
+</testcase>
+<testcase name="Homepage › should display SophiaHackLab branding" classname="homepage.spec.ts" time="4.521">
+</testcase>
+<testcase name="Homepage › should have working navigation links" classname="homepage.spec.ts" time="4.4">
+</testcase>
+<testcase name="Homepage › should display tagline" classname="homepage.spec.ts" time="3.843">
+</testcase>
+</testsuite>
+<testsuite name="projects.spec.ts" timestamp="2025-12-20T06:14:51.324Z" hostname="webkit" tests="15" failures="0" skipped="0" time="77.546" errors="0">
+<testcase name="Project Pages › should load ROV project page" classname="projects.spec.ts" time="4.825">
+</testcase>
+<testcase name="Project Pages › should display ROV project content" classname="projects.spec.ts" time="4.326">
+</testcase>
+<testcase name="Project Pages › should have related pages for ROV" classname="projects.spec.ts" time="4.713">
+</testcase>
+<testcase name="Project Pages › should load Triviak Real project page" classname="projects.spec.ts" time="4.931">
+</testcase>
+<testcase name="Project Pages › should display Triviak Real project content" classname="projects.spec.ts" time="4.607">
+</testcase>
+<testcase name="Project Pages › should have related pages for Triviak Real" classname="projects.spec.ts" time="4.413">
+</testcase>
+<testcase name="Project Pages › should load Triviak Mini project page" classname="projects.spec.ts" time="4.838">
+</testcase>
+<testcase name="Project Pages › should display Triviak Mini project content" classname="projects.spec.ts" time="4.796">
+</testcase>
+<testcase name="Project Pages › should have related pages for Triviak Mini" classname="projects.spec.ts" time="4.696">
+</testcase>
+<testcase name="Project Pages › should load Fête de la Science project page" classname="projects.spec.ts" time="4.519">
+</testcase>
+<testcase name="Project Pages › should display Fête de la Science project content" classname="projects.spec.ts" time="4.774">
+</testcase>
+<testcase name="Project Pages › should have related pages for Fête de la Science" classname="projects.spec.ts" time="4.329">
+</testcase>
+<testcase name="Project Pages › should render markdown content correctly" classname="projects.spec.ts" time="3.374">
+</testcase>
+<testcase name="Project Pages › should have CONTRIBUTING page for each project" classname="projects.spec.ts" time="9.477">
+</testcase>
+<testcase name="Project Pages › should have TODO page for each project" classname="projects.spec.ts" time="8.928">
+</testcase>
+</testsuite>
+<testsuite name="sidebar.spec.ts" timestamp="2025-12-20T06:14:51.324Z" hostname="webkit" tests="4" failures="0" skipped="0" time="19.036" errors="0">
+<testcase name="Sidebar Navigation › should display sidebar on docs page" classname="sidebar.spec.ts" time="4.259">
+</testcase>
+<testcase name="Sidebar Navigation › should have projects section in sidebar" classname="sidebar.spec.ts" time="4.951">
+</testcase>
+<testcase name="Sidebar Navigation › should navigate to project pages from sidebar" classname="sidebar.spec.ts" time="5.082">
+</testcase>
+<testcase name="Sidebar Navigation › should show nested menu structure" classname="sidebar.spec.ts" time="4.744">
+</testcase>
+</testsuite>
+</testsuites>

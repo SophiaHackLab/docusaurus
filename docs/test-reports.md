@@ -12,6 +12,15 @@ Nous utilisons [Playwright](https://playwright.dev/) pour les tests end-to-end s
 
 ## Derniers rapports de tests
 
+### 🌐 Rapports de tests déployés
+
+Les rapports de tests les plus récents sont automatiquement déployés sur le site web et accessibles directement via les liens suivants:
+
+- **📈 [Rapport HTML interactif](https://sophiahacklab.github.io/docusaurus/test-reports/index.html)** - Visualisation complète avec captures d'écran et détails
+- **📊 [Rapport JUnit XML](https://sophiahacklab.github.io/docusaurus/test-reports/junit.xml)** - Format XML pour intégration CI/CD
+
+Ces rapports sont mis à jour automatiquement à chaque déploiement sur la branche `main`.
+
 ### Rapports locaux
 
 Après l'exécution des tests, deux rapports sont disponibles localement:
