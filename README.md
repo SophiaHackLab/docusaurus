@@ -1,8 +1,46 @@
-# Documentation SophiaHackLab
+# Site web de documentation du SophiaHackLab
 
-Le présent document constitue le site web officiel de documentation pour [SophiaHackLab](https://www.shl.contact/), un hackerspace collaboratif regroupant ingénieurs, artistes, scientifiques et entrepreneurs, situé à Sophia-Antipolis, France.
+Le présent document constitue le code source du site web officiel de documentation du [SophiaHackLab](https://www.shl.contact/), un hackerspace collaboratif regroupant ingénieurs, artistes, scientifiques et entrepreneurs, situé à Sophia-Antipolis, France.
 
-Ce site est développé avec [Docusaurus](https://docusaurus.io/), un générateur de sites web statiques moderne.
+Ce site est développé avec [Docusaurus](https://docusaurus.io/), un générateur de sites web statiques moderne. Il permet de gérer aisément du contenu, comme des articles de blog ou de la documentation pour les projets du SHL: ajouter/modifier/supprimer des fichiers markdowns dans ce répertoire sur la branche `main` déploiera automatiquement ces changements sur le site web <https://sophiahacklab.github.io/docusaurus/>.
+
+## Structure du projet
+
+```
+.
+├── docs/                   # Fichiers markdown de documentation
+│   ├── intro.md            # Page d'introduction
+│   ├── contributing.md     # Guide de contribution (dans la sidebar)
+│   ├── test-reports.md     # Documentation des rapports de tests
+│   └── projects/           # Documentation des projets
+│       ├── fete_de_la_science/
+│       ├── rov/
+│       └── triviak/
+│           ├── mini/
+│           └── real/
+├── blog/                   # Articles de blog
+│   ├── 2025-01-06-campagne-dons-2025.md
+│   ├── 2024-12-15-innovation-hackerspaces.md
+│   ├── 2025-01-05-open-talks-rust.md
+│   ├── authors.yml         # Auteurs du blog
+│   └── tags.yml            # Tags du blog
+├── src/                    # Composants React et pages
+├── static/                 # Ressources statiques
+├── tests/                  # Tests e2e Playwright
+│   ├── homepage.spec.ts
+│   ├── sidebar.spec.ts
+│   └── projects.spec.ts
+├── scripts/                # Scripts utilitaires
+│   └── test-local.sh       # Script de test local
+├── docusaurus.config.ts    # Configuration Docusaurus
+├── playwright.config.ts    # Configuration Playwright
+├── sidebars.ts             # Configuration de la sidebar (autogénérée)
+└── DEPLOYMENT.md           # Instructions de déploiement
+```
+
+## Contribuer
+
+Le fichier [CONTRIBUTING.md](./docs/contributing.md) donne des détails concernant les contributions.
 
 ## Démarrage rapide
 
@@ -67,40 +105,6 @@ Ouvrir le rapport de tests HTML dans votre navigateur:
 
 ```bash
 npm run test:report
-```
-
-## Structure du projet
-
-```
-.
-├── docs/                   # Fichiers markdown de documentation
-│   ├── intro.md            # Page d'introduction
-│   ├── contributing.md     # Guide de contribution (dans la sidebar)
-│   ├── test-reports.md     # Documentation des rapports de tests
-│   └── projects/           # Documentation des projets
-│       ├── fete_de_la_science/
-│       ├── rov/
-│       └── triviak/
-│           ├── mini/
-│           └── real/
-├── blog/                   # Articles de blog
-│   ├── 2025-01-06-campagne-dons-2025.md
-│   ├── 2024-12-15-innovation-hackerspaces.md
-│   ├── 2025-01-05-open-talks-rust.md
-│   ├── authors.yml         # Auteurs du blog
-│   └── tags.yml            # Tags du blog
-├── src/                    # Composants React et pages
-├── static/                 # Ressources statiques
-├── tests/                  # Tests e2e Playwright
-│   ├── homepage.spec.ts
-│   ├── sidebar.spec.ts
-│   └── projects.spec.ts
-├── scripts/                # Scripts utilitaires
-│   └── test-local.sh       # Script de test local
-├── docusaurus.config.ts    # Configuration Docusaurus
-├── playwright.config.ts    # Configuration Playwright
-├── sidebars.ts             # Configuration de la sidebar (autogénérée)
-└── DEPLOYMENT.md           # Instructions de déploiement
 ```
 
 ## Déploiement
@@ -240,17 +244,13 @@ La sidebar est automatiquement générée à partir de la structure du système 
 
 ## Blog
 
-Le site comprend 3 articles de blog spécifiques au SHL:
+Le site comprend des articles de blog spécifiques au SHL, tels que:
 
 - **Campagne de dons 2025** - Informations sur le soutien au SHL via les dons
 - **Innovation dans les hackerspaces** - Comment les hackerspaces catalysent les écosystèmes technologiques
 - **Open Talks: Rust** - Annonce d'événement pour la présentation Rust (14 janvier 2025)
 
 Tous les articles de blog comportent le branding SHL et sont correctement tagués pour une navigation facilitée.
-
-## Contribuer
-
-Veuillez consulter [CONTRIBUTING.md](./docs/contributing.md) pour les détails concernant notre code de conduite et le processus de soumission des pull requests.
 
 ## À propos du SophiaHackLab
 
