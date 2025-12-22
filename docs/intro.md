@@ -4,11 +4,11 @@ sidebar_position: 1
 
 # Accueil
 
-Bienvenue sur la documentation du **SophiaHackLab**!
+Bienvenue sur la documentation du **SHL**!
 
-## À propos du SophiaHackLab
+## À propos du SHL
 
-Le SophiaHackLab est un hackerspace collaboratif pour ingénieurs, artistes, scientifiques et entrepreneurs situé à Sophia-Antipolis, France. Notre espace favorise la créativité, l'innovation et le partage de connaissances.
+Le SHL (Sophia Hack Lab) est un hackerspace, un lieu collaboratif pour ingénieurs, artistes, scientifiques et entrepreneurs situé à Sophia-Antipolis, France. Notre espace favorise la créativité, l'innovation et le partage de connaissances.
 
 **Site web:** [www.shl.contact](https://www.shl.contact/)
 **Localisation:** Space Antipolis, Bâtiment 9, Sophia-Antipolis
