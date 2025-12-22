@@ -14,14 +14,14 @@
 ## Planification pré-événement
 
 ### Priorité élevée
+
 - [ ] Définir le thème et les domaines d'intérêt
-- [ ] Recruter des animateurs d'ateliers et des présentateurs
+- [ ] Identifier les bénévoles qui animeront les ateliers
 - [ ] Réserver l'espace et confirmer la logistique
 - [ ] Créer du matériel promotionnel
 
 ### Priorité moyenne
 - [ ] Élaborer les plans d'ateliers et le matériel
-- [ ] Coordonner avec les autres participants
 - [ ] Préparer les démonstrations et les expositions
 - [ ] Organiser le planning des bénévoles
 
