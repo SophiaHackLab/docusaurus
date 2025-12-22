@@ -16,6 +16,8 @@ Projet de ROV (Véhicule Sous-Marin Filoguidé)
 
 Ce projet rassemble des ingénieurs, des artistes et des scientifiques de notre hackerspace collaboratif pour concevoir, construire et opérer des ROV. C'est un exemple parfait de l'approche interdisciplinaire de SHL, combinant l'ingénierie mécanique, l'électronique, le développement logiciel et la résolution créative de problèmes.
 
+![1587280400BoxfishROV](https://github.com/user-attachments/assets/25292a6d-5341-445e-9b00-86ef1c20e541)
+
 ## Objectifs du projet
 
 - Concevoir et construire des ROV fonctionnels
