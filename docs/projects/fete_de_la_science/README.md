@@ -9,7 +9,7 @@
 
 ## Vue d'ensemble
 
-Participation du SophiaHackLab à la Fête de la Science - un festival scientifique annuel célébrant la découverte et l'innovation scientifiques.
+Participation du SHL au Village des Sciences et de l'Innovation Antibes Sophia Antipolis.
 
 ## Description
 
