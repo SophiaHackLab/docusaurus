@@ -26,4 +26,4 @@ Ce projet documente les activités, ateliers et démonstrations de SHL pour la F
 
 - Dépôt du projet: [Lien à ajouter]
 - Détails de l'événement: [Lien à ajouter]
-- SophiaHackLab: https://www.shl.contact/
+- SHL : https://www.shl.contact/
