@@ -10,7 +10,7 @@
 
 ## Vue d'ensemble
 
-Le projet ROV du SophiaHackLab - construction et programmation de véhicules sous-marins téléguidés.
+Projet de ROV (Véhicule Sous-Marin Filoguidé)
 
 ## Description
 
